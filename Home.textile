@@ -1,2 +1,2 @@
 This is the wiki attached to ledger's github repository; we don't currently use it.
-See [ledger-cli.org](http://ledger-cli.org) instead!
+See [[http://ledger-cli.org]] instead!
