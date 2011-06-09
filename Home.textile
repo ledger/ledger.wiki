@@ -1,1 +1,1 @@
-This is the ledger wiki. See also the main site at [[http://ledger-cli.org]].
+This is the ledger wiki. Click "Pages":_pages to see what's here. See also the main site at [[http://ledger-cli.org]].
