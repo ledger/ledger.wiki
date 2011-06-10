@@ -72,7 +72,10 @@ Anmerkung: Betrag von "Umsatzsteuervorauszahlungen" wird vorangemeldet
 
 Findet vorher der Jahresabschluss statt:
 
+
  Passiva:sonst._Verbindlichkeiten:Umsatzsteuer:Umsatzsteuer_19%                           -19.00 EUR
  Jahresabschluss_2010:sonst._Verbindlichkeiten:Umsatzsteuer:Umsatzsteuer_19%               19.00 EUR
  Aktiva:sonst._Vermögensgegenstände:Vorsteuer:Abziehbare_Vorsteuer_19%                    190.00 EUR
  Jahresabschluss_2010:sonst._Vermögensgegenstände:Vorsteuer:Abziehbare_Vorsteuer_19%     -190.00 EUR
+
+
