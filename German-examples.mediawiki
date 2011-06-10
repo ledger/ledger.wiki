@@ -79,3 +79,4 @@ Findet vorher der Jahresabschluss statt:
  Jahresabschluss_2010:sonst._Vermögensgegenstände:Vorsteuer:Abziehbare_Vorsteuer_19%     -190.00 EUR
 
 
+.
