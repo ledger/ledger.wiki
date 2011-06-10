@@ -70,7 +70,7 @@ Anmerkung: Betrag von "Umsatzsteuervorauszahlungen" wird vorangemeldet
 
 == Umsatzsteuer ==
 
-Findet vorher der Jahresabschluss statt:
+Findet vor dem Umsatzsteuervoranmeldungsstichtag der Jahresabschluss statt:
 
 
  Passiva:sonst._Verbindlichkeiten:Umsatzsteuer:Umsatzsteuer_19%                           -19.00 EUR
