@@ -5,7 +5,7 @@ Welcome to the Ledger wiki - feel free to correct/add information.
 * [http://ledger-cli.org Main website]
 * [[Branch and bug policies]]
 * [[Roadmap for 3.0]]
-* Ledger [[Ports|ports]] to different languages
+* [[Ports]] to different languages
 * [[Who's using Ledger?]]
 
 
