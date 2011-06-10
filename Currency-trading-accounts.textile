@@ -1,5 +1,3 @@
-h1. Currency Trading Accounts
-
 Currency trading accounts allows one to keep track of currency gains and losses at any instant of time.  
 This means that for any given period, the balance sheet will change by the profit earnt during that period.
 For a fuller description of currency trading accounts and their motivation see "here":http://www.mathstat.dal.ca/~selinger/accounting/tutorial.html#4.
