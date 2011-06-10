@@ -13,8 +13,8 @@ Welcome to the Ledger wiki - feel free to correct/add information.
 
 * [[Terminology]] used in ledger
 * [[Examples]] - Useful examples
-* [[Multiple-currencies|Currency Trading Accounts]]
 * [[Reconciling]] tips
+* [[Multiple-currencies|Currency Trading Accounts]]
 
 
 Click [https://github.com/jwiegley/ledger/wiki/_pages Pages] to see a list of all available pages.
