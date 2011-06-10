@@ -1,0 +1,83 @@
+Beispiele für häufige Buchungen '''(bitte ergänzen bzw. korrigieren)'''
+
+
+= Einkauf =
+Es wird eine EDV-Software zu 1190.00 EUR eingekauft:
+
+
+== Sofortzahlung ==
+
+Die Software wird sofort bezahlt (z.B. im Laden mit EC-Karte):
+ Aktiva:Bank                                                                         -1190.00 EUR
+ Aktiva:sonst._Vermögensgegenstände:Vorsteuer:Abziehbare_Vorsteuer_19%                 190.00 EUR
+ Aktiva:EDV-Software                                                                  1000.00 EUR
+
+
+== Zielkauf ==
+
+Erst wird bestellt und geliefert, dann wird gezahlt:
+
+
+=== Bestellung/Lieferung ===
+
+ Aktiva:EDV-Software                                                                  1000.00 EUR
+ Aktiva:sonst._Vermögensgegenstände:Vorsteuer:Abziehbare_Vorsteuer_19%                 190.00 EUR
+ Passiva:Verbindlichkeiten:VLL                                                       -1190.00 EUR
+
+
+=== Bezahlung ===
+
+ Aktiva:Bank                                                                         -1190.00 EUR
+ Passiva:Verbindlichkeiten:VLL                                                        1190.00 EUR
+
+
+= Verkauf =
+
+Es wird etwas aus dem Lager für 119.00 EUR verkauft (19% USt)
+
+
+== Rechnungsstellung ==
+
+ Aktiva:FLL                                                                            119.00 EUR
+ Passiva:Lager                                                                        -100.00 EUR
+ Passiva:sonst._Verbindlichkeiten:Umsatzsteuer_19%                                     -19.00 EUR
+
+
+== Zahlungseingang ==
+
+ Aktiva:Bank                                                                           119.00 EUR
+ Aktiva:FLL                                                                           -119.00 EUR
+
+
+= Umsatzsteuer =
+
+Es wurden (bis zum Stichtag) 190.00 EUR Vorsteuer gezahlt und 19.00 EUR Umsatzsteuer einbehalten. 
+
+
+== Umsatzsteuervoranmeldung ==
+
+ Aktiva:sonst._Vermögensgegenstände:Vorsteuer:Abziehbare_Vorsteuer_19%                -190.00 EUR
+ Passiva:sonst._Verbindlichkeiten:Umsatzsteuer:Umsatzsteuer_19%                         19.00 EUR
+ Passiva:sonst._Verbindlichkeiten:Umsatzsteuer:Umsatzsteuervorauszahlungen            -171.00 EUR
+
+Anmerkung: Betrag von "Umsatzsteuervorauszahlungen" wird vorangemeldet 
+* Negativer Betrag -> zu erwartende Erstattung vom FA
+* Positiver Betrag -> zu erwartende Zahlung an das FA
+
+
+== Umsatzsteuervorauszahlung/Erstattung ==
+
+ Aktiva:Bank                                                                           171.00 EUR
+ Passiva:sonst._Verbindlichkeiten:Umsatzsteuer:Umsatzsteuervorauszahlungen            -171.00 EUR
+
+
+= Jahresabschluss =
+
+== Umsatzsteuer ==
+
+Findet vorher der Jahresabschluss statt:
+
+ Passiva:sonst._Verbindlichkeiten:Umsatzsteuer:Umsatzsteuer_19%                           -19.00 EUR
+ Jahresabschluss_2010:sonst._Verbindlichkeiten:Umsatzsteuer:Umsatzsteuer_19%               19.00 EUR
+ Aktiva:sonst._Vermögensgegenstände:Vorsteuer:Abziehbare_Vorsteuer_19%                    190.00 EUR
+ Jahresabschluss_2010:sonst._Vermögensgegenstände:Vorsteuer:Abziehbare_Vorsteuer_19%     -190.00 EUR
