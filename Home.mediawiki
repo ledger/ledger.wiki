@@ -12,6 +12,7 @@ Welcome to the Ledger wiki - feel free to correct/add information.
 = Documentation =
 
 * [[Terminology]] used in ledger
+* [[Notes from the Group]]
 * [[Examples]] - Useful examples
 * [[Reconciling]] tips
 * [[Currency Trading Accounts]]
