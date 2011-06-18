@@ -13,7 +13,7 @@ If a posting comment is a date (with brackets), it modifies the date for that po
       Assets:Bank  $400.00
       Income:Check  $-400.00 ; [2010/01/01]
 
-You can use metadata to override the payee field for individual postings within a transaction:
+You can use metadata to override the payee field for individual postings within a transaction: ([source](http://groups.google.com/group/ledger-cli/browse_thread/thread/6abc53b7905f8865))
 
     2010/06/17 Sample
       Assets:Bank  $400.00
@@ -139,6 +139,8 @@ Declare pairs of accounts between which transfers could validly occur ([source](
 
 # Group-By
 
+([source](http://groups.google.com/group/ledger-cli/msg/e14726b0d1f212aa))
+
 In the `next` branch there is a new option: `--group=by=EXPR`.  It causes multiple sub-reports to be generated, one for each varying value of EXPR.  In cases where EXPR returns a null, no report is created. For example, you can see multiple register reports for the differing values of the tag `Client` -- and only for transactions which have that tag -- using:
 
     ledger reg --group-by='tag("Client")'
@@ -188,4 +190,5 @@ is _invalid_! Any `Expenses:Food` or `Expenses:Health` posting will match the fi
 To sort budget elements always use reversed order (`sort -r`), this assures that child accounts always come before their parents (e.g. `Expenses:Food` before `Expenses`).
 
 # Further reading
-* [Useful links from the mailing list](http://groups.google.com/group/ledger-cli/msg/8b5349eb0d27f1cb) as of Apr 10 2010
+* [Useful links from the mailing list](http://groups.google.com/group/ledger-cli/msg/8b5349eb0d27f1cb) (Apr 10 2010)
+* [Handling tithe and taxes](http://groups.google.com/group/ledger-cli/browse_thread/thread/cb92be9afa95b691) (Jul 28 2010)
