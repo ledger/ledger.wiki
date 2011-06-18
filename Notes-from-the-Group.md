@@ -186,3 +186,6 @@ is _invalid_! Any `Expenses:Food` or `Expenses:Health` posting will match the fi
         Assets
 
 To sort budget elements always use reversed order (`sort -r`), this assures that child accounts always come before their parents (e.g. `Expenses:Food` before `Expenses`).
+
+# Further reading
+* [Useful links from the mailing list](http://groups.google.com/group/ledger-cli/msg/8b5349eb0d27f1cb) as of Apr 10 2010
