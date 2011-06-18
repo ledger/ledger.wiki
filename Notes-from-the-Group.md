@@ -137,6 +137,8 @@ Declare pairs of accounts between which transfers could validly occur ([source](
         Expenses:Food    00
         Assets:Checking
 
+(Note however that this currently does not work as `/Checking/` matches the `Assets:Checking` posting and thus the value of `account` won't be 'Expenses:Food' nor is there any way to get to that other posting if I'm not mistaken.)
+
 # Group-By
 
 ([source](http://groups.google.com/group/ledger-cli/msg/e14726b0d1f212aa))
