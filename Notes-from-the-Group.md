@@ -1,3 +1,5 @@
+The following notes are extracted from the [mailing list](http://groups.google.com/group/ledger-cli) and seek to provide some insight until the documentation for 3.0 is written.
+
 # Commodity Names
 
 May contain numbers or spaces but must be quoted in that case.
@@ -86,7 +88,9 @@ So, the example given at the top of this e-mail could now be:
 All three are equivalent.
 
 
-# Assertions
+# Checks and Assertions
+
+Use "assert" instead of "check" if you want it to be an error.
 
 These can occur in many places:
     
@@ -118,6 +122,20 @@ These can occur in many places:
       assert account("Expenses:Food").total == $100
       Assets:Checking
       assert account("Expenses:Food").total == $100
+
+## Examples
+impose sanity limits on transaction amounts, e.g. flag anything £5000 ([source](http://groups.google.com/group/ledger-cli/msg/cd2515243b885e99))
+
+    = true
+        check abs(amount) < 5000
+
+Declare pairs of accounts between which transfers could validly occur ([source](http://groups.google.com/group/ledger-cli/msg/cd2515243b885e99))
+
+    = /Checking/
+        check account =~ /Expense/
+    2010-06-24 Sample
+        Expenses:Food    00
+        Assets:Checking
 
 # Group-By
 
