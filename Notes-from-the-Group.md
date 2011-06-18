@@ -92,7 +92,7 @@ All three are equivalent.
 
 Use "assert" instead of "check" if you want it to be an error.
 
-These can occur in many places:
+These can occur in many places: ([source](http://groups.google.com/group/ledger-cli/msg/504766486363c6f3))
     
     ; Within an automated transaction, the assert is evaluated every time
     ; a posting is matched, with the expression context set to the
