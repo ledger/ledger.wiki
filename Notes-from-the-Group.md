@@ -75,9 +75,9 @@ Where COMMAND is any command verb, OPTIONS can occur _anywhere_, and SEARCH-TERM
      meta word=value   alternate for 'tag word=value'
      expr 'EXPR'       apply the given value expression as a predicate
      '=EXPR'           shorthand for 'expr EXPR'
-     \( TERMS \)       group terms; useful if using and/or/not
+     \ ( TERMS \ )     group terms; useful if using and/or/not
 
-(That last one should be backslash-paren TERMS backslash-paren. The obvious ways to type it in Markdown aren't working.)
+(That last one should have no space between backslash and parenthesis. The obvious ways to type it in Markdown aren't working.)
 
 So, the example given at the top of this e-mail could now be:
 
