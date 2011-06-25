@@ -11,3 +11,9 @@ I'm a college student who just moved from the dorms to an apartment, complete wi
 The flexibility of Ledger's reporting, and the ease with which I can enter transactions, has made my entry into double-entry accounting a breeze. I can use Assets, Expenses, and Liabilities with the flexibility and __glorious power__ they were meant to have. 
 
 --*spiffytech*
+
+-----
+
+I'm a software developer who has used Ledger to keep my finacnes sane for more than four years. It has been a huge help as I was getting myself back onto my feet after college, and even helped me pay my car off far earlier than anticipated. I wrote "this article":http://bugsplat.info/2010-05-23-keeping-finances-with-ledger.html in 2010 about how I use ledger.
+
+--*peterkeen*
