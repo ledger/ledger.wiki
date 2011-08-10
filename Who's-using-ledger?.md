@@ -22,4 +22,4 @@ Ledger also inspire me to implement an accounting/banking system deployed in the
 
 This is a free system, I do it for free. And the main philosophy is borrowed from John Wiegley.
 
--Denny(markfilebat@126.com)
+—Denny(markfilebat@126.com)
