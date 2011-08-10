@@ -17,3 +17,13 @@ The flexibility of Ledger's reporting, and the ease with which I can enter trans
 I'm a software developer who has used Ledger to keep my finacnes sane for more than four years. It has been a huge help as I was getting myself back onto my feet after college, and even helped me pay my car off far earlier than anticipated. I wrote "this article":http://bugsplat.info/2010-05-23-keeping-finances-with-ledger.html in 2010 about how I use ledger.
 
 --*peterkeen*
+
+-----
+Hi, I am Denny from Shanghai. And I am a heavy emacser, using ledger for ~4 years. The most charming part is that everything is just a plaintext file. Though it looks simple, it really powerful and wonderful!
+
+Ledger also inspire me to implement an accounting/banking system deployed in the way of SaaS(Software as a service). Users can access the system from web browser, or android/iphone app. And everyone's finance data is stored in a seperate sqlite file. The data can be exported as a ledger file.
+
+This is a free system, I do it for free. And the main philosophy is borrowed from John Wiegley.
+
+Regards,
+Denny(markfilebat@126.com)
