@@ -12,7 +12,7 @@ The flexibility of Ledger’s reporting, and the ease with which I can enter tra
 
 —spiffytech
 
-I’m a software developer who has used Ledger to keep my finacnes sane for more than four years. It has been a huge help as I was getting myself back onto my feet after college, and even helped me pay my car off far earlier than anticipated. I wrote this article in 2010 about how I use ledger.
+I’m a software developer who has used Ledger to keep my finances sane for more than four years. It has been a huge help as I was getting myself back onto my feet after college, and even helped me pay my car off far earlier than anticipated. I wrote this article in 2010 about how I use ledger.
 
 —peterkeen
 
