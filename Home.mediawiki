@@ -16,6 +16,6 @@ Welcome to the Ledger wiki - feel free to correct/add information.
 * [[Examples]] - Useful examples
 * [[Reconciling]] tips
 * [[Currency Trading Accounts]]
-* [[Entering Data]]
+* [[Entering Data]] - ways to do it more efficiently
 
 Click [https://github.com/jwiegley/ledger/wiki/_pages Pages] to see a list of all available pages.
