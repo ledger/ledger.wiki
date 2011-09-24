@@ -13,7 +13,7 @@ and, if you don't already have them:
     filetype plugin indent on
     syntax on
 
-Vim should now do syntax highlighting on your Ledger files, assuming they have a .ldg or .ledger extension.  It will also 'fold' them so that each entry is represented by a single line.  You can open and close a single entry to see the details using 'zo' and 'zc' - see `:h fold` for more information on folding.
+Vim should now do syntax highlighting on your Ledger files, assuming they have a .ldg or .ledger extension.  It will also 'fold' them so that each entry is represented by a single line.  You can open and close a single entry to see the details using 'zo' and 'zc' - see `:h fold` for more information on folding.  A quick note: metadata is only recognised as such and nicely coloured if you have at least two spaces before the semicolon.
 
 You also get auto-completion on account names using Ctrl-X Ctrl-O (&lt;C-X&gt;&lt;C-O&gt; in vim parlance).  If you have an account called `Assets:Bank:Checking`, you can find and insert it by typing `As:B:Ch<C-X><C-O>`.  Saves typing, and reduces errors.
 
