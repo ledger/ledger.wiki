@@ -31,3 +31,9 @@ if you're missing a transaction, you can just cut and paste.
 I've got a "similar (Haskell) script":http://www.khjk.org/log/2009/oct/ledger.html for CSV-data, along with some tips on fetching the data via HBCI (online API provided by most German banks):
 
 -Pesco
+
+----
+
+Andrew Cantino has a csv import script that learns what your accounts are: 
+* http://blog.andrewcantino.com/post/1503439483/command-line-accounting-with-ledger-and-reckon
+* http://github.com/iterationlabs/reckon
