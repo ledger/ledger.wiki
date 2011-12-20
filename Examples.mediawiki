@@ -1,7 +1,0 @@
-= Common =
-
-= Country specific =
-
-* [[German examples|Germany]]
-* [[Norwegian examples|Norway]]
-
