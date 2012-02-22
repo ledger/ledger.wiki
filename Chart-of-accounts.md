@@ -1,3 +1,5 @@
+_I'm experimenting with something like this personally, but it's an imperfect solution to a poorly-defined problem_
+
 <pre>
 ; Chart of Accounts file, to be !included.
 ; this is intended to represent a full CofA, to populate hledger-web-add drop-downs 
