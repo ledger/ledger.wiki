@@ -30,5 +30,12 @@ _I'm experimenting with something like this personally, it works, but it's an im
 ; this is not a complete CofA
 </pre>
 
-Currently, I use (something like) this as an !include d file, and I was almost surprised that is (mostly) works as intended. It is imperfect in that it is treated as a regular transaction, and is by definition related to **every** other transaction, so is seen in most listings, where it ought to be un-seen, most of the time. That it's entries must be non-zero is annoying, and that is is balancing with the **equity** account probably has implications I only dimply understand, but makes sense for many starting-balances.
-I intend to fully flesh out my version to include all the metada I might ever want about each account, including real-world co-ordinates, like contact information, account details, filesystem uri, associated information files, account threshholds, associated interest-rates.. the works, consolidated in a text-file where I keep my accounting data, how convenient. Not only that, but down the road all of this metada may be made available to any other report-type, where more detail about the actual account is wanted.
+Currently, I use (something like) this as an !include d file, and I was almost surprised that is (mostly) works as intended. It is imperfect in that it is treated as a regular transaction, and is by definition related to **every** other transaction, so is seen in most listings, where it ought to be un-seen, most of the time. That it's entries must be non-zero is annoying, and that is is balancing with the **equity** account probably has implications I only dimly understand, but makes sense for many starting-balances.
+I intend to fully flesh out my version to include all the metada I might ever want about each account, including real-world co-ordinates, like contact information, account details, filesystem uri, associated information files, account threshholds, associated interest-rates.. the works, consolidated in a text-file where I keep my accounting data, how convenient! 
+Down the road all of this metada may be made available to any other report-types, where more detail about the actual account is wanted.
+If this sort of thing were adopted for main-stream use, I could see it being applied to other data.ledger files with an *!accounts* (instead of !include) or in-line under a block-designator like
+~accounts
+this:that
+this:the:other
+~end
+an it would be good to be able to attach a CofA.ledger file from the command-line, or as an environment-variable.
