@@ -43,7 +43,7 @@ Down the road all of this metada may be made available to any other report-types
 If this sort of thing were adopted for main-stream use, I could see it being applied to other data.ledger files with an 
 
 <pre>
-accounts ./myCofA.ledger 
+!accounts ./myCofA.ledger 
 </pre>
 
 (instead of !include) or in-line under a block-designator like
