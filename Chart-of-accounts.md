@@ -40,7 +40,11 @@ I intend to fully flesh out my version to include all the metada I might ever wa
 
 Down the road all of this metada may be made available to any other report-types, where more detail about the actual account is wanted.
 
-If this sort of thing were adopted for main-stream use, I could see it being applied to other data.ledger files with an **!accounts myCofA.ledger** (instead of !include) or in-line under a block-designator like
+If this sort of thing were adopted for main-stream use, I could see it being applied to other data.ledger files with an 
+
+ **!accounts myCofA.ledger** 
+
+(instead of !include) or in-line under a block-designator like
 
 <pre>
 ~accounts
