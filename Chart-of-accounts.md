@@ -10,7 +10,7 @@ _I'm experimenting with something like this personally, it works, but it's an im
 2011/01/01 Chart of Accounts  ; including notes and starting balances
     assets                        1
     assets:cash                   17.00 ; otherwise known as my left-front pocket
-    assets:PCF:chequing           28000 ; acct#23456789
+    assets:PCF:chequing           28000 ; acct#:23456789
 ; interest_annual:2% on balances over 3k
     assets:RBC:chequing           1 ; account closed ?
     expenses:insurance:home       100 ;StateFarm
@@ -21,7 +21,7 @@ _I'm experimenting with something like this personally, it works, but it's an im
     income:djp:dp_services        -1
     income:lena:lc_pay            -100
     liabilities:SecureCap         -40000
-    liabilities:Mortgage         -160000 ; acct#1726354
+    liabilities:Mortgage         -160000 ; acct#:1726354
 ; Imaginary Mortgage Group inc.
 ; interest_annual:3.75% ; fixed until:2015-04-01
     liabilities:CIBC:DP_line      -12000
@@ -31,6 +31,7 @@ _I'm experimenting with something like this personally, it works, but it's an im
     liabilities:personal:betzy    -1200
     assets:home:resale_value      360000 ; estimate
     equity:starting_bal
+
 ; this is not a complete CofA, by a long stretch
 </pre>
 
