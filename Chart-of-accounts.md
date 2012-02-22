@@ -14,13 +14,14 @@ _I'm experimenting with something like this personally, it works, but it's an im
 ; interest_annual:2% on balances over 3k
     assets:RBC:chequing           1 ; account closed ?
     expenses:insurance:home       100 ;StateFarm
-    expenses:telcom:Bell          700 ;416-123-4567
+    expenses:telcom:Bell          700 ; acct#:416-123-4567
     expenses:telcom:ISP           1 ; acct#:9876543
     expenses:telcom:djp-wind      1; cel phone service
     expenses:utils:hydro          1
     income:djp:dp_services        -1
     income:lena:lc_pay            -100
     liabilities:SecureCap         -40000
+; name:Secure Capitalist Home Improvement Loan
     liabilities:Mortgage         -160000 ; acct#:1726354
 ; Imaginary Mortgage Group inc.
 ; interest_annual:3.75% ; fixed until:2015-04-01
