@@ -21,7 +21,8 @@ _I'm experimenting with something like this personally, it works, but it's an im
     income:djp:dp_services        -1
     income:lena:lc_pay            -100
     liabilities:SecureCap         -40000
-    liabilities:Mortgage         -160000 ; Imaginary Mortgage Group inc.
+    liabilities:Mortgage         -160000 ; acct#1726354
+; Imaginary Mortgage Group inc.
 ; interest_annual:3.75% ; fixed until:2015-04-01
     liabilities:CIBC:DP_line      -12000
     liabilities:CapOne:MC         -100
@@ -33,7 +34,7 @@ _I'm experimenting with something like this personally, it works, but it's an im
 ; this is not a complete CofA, by a long stretch
 </pre>
 
-Currently, I use (something like) this as an !include d file, and I was almost surprised that is (mostly) works as intended. It is imperfect in that it is treated as a regular transaction, and is by definition related to **every** other transaction, so is seen in most listings, where it ought to be un-seen, most of the time. That it's entries must be non-zero is annoying, and that is is balancing with the **equity** account probably has implications I only dimly understand, but makes sense for many starting-balances. It looks suspiciously like the budget data files under **~monthly** and **~annual**, and while I don't currently use those budget functions, it would be interesting to consider fusing the budget amounts and equity transfers in with the Chart of Accounts, in a single file.
+Currently, I use (something like) this as an !include d file, and I was almost surprised that is (mostly) works as intended. It is imperfect in that it is treated as a regular transaction, and is by definition related to **every** other transaction, so is seen in most listings, where it ought to be un-seen, most of the time. That it's entries must be non-zero is annoying, and that is is balancing with the **equity** account probably has implications I only dimly understand, but makes sense for many starting-balances. It looks suspiciously like the budget data files under **~monthly** and **~annual**, and while I don't currently use those budget functions, it would be interesting to consider fusing the budget amounts and equity transfers in with the Chart of Accounts, in a single file, an almost perfect snapshop of your financial context.
 
 I intend to fully flesh out my version to include all the metada I might ever want about each account, including real-world co-ordinates, like contact information, account details, filesystem uri, associated information files, account threshholds, associated interest-rates.. the works, consolidated in a text-file where I keep my accounting data, how convenient! 
 
