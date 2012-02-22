@@ -1,4 +1,4 @@
-_I'm experimenting with something like this personally, but it's an imperfect solution to a poorly-defined problem_
+_I'm experimenting with something like this personally, it works, but it's an imperfect solution to a poorly-defined problem_
 
 <pre>
 ; Chart of Accounts file, to be !included.
