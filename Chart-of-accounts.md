@@ -9,25 +9,28 @@ _I'm experimenting with something like this personally, it works, but it's an im
  
 2011/01/01 Chart of Accounts  ; including notes and starting balances
     assets                        1
-    assets:cash                   17.00
-    assets:PCF:chequing           28000
+    assets:cash                   17.00 ; otherwise known as my left-front pocket
+    assets:PCF:chequing           28000 ; acct#23456789
+; interest_annual:2% on balances over 3k
     assets:RBC:chequing           1 ; account closed ?
     expenses:insurance:home       100 ;StateFarm
     expenses:telcom:Bell          700 ;416-123-4567
-    expenses:telcom:ISP           1
-    expenses:telcom:djp-wind      1; cel phone
+    expenses:telcom:ISP           1 ; acct#:9876543
+    expenses:telcom:djp-wind      1; cel phone service
     expenses:utils:hydro          1
     income:djp:dp_services        -1
     income:lena:lc_pay            -100
     liabilities:SecureCap         -40000
     liabilities:Mortgage         -160000 ; Imaginary Mortgage Group inc.
+; interest_annual:3.75% ; fixed until:2015-04-01
     liabilities:CIBC:DP_line      -12000
     liabilities:CapOne:MC         -100
+; interst_annual:7.4%
     liabilities:parking tickets   -320
     liabilities:personal:betzy    -1200
     assets:home:resale_value      360000 ; estimate
     equity:starting_bal
-; this is not a complete CofA
+; this is not a complete CofA, by a long stretch
 </pre>
 
 Currently, I use (something like) this as an !include d file, and I was almost surprised that is (mostly) works as intended. It is imperfect in that it is treated as a regular transaction, and is by definition related to **every** other transaction, so is seen in most listings, where it ought to be un-seen, most of the time. That it's entries must be non-zero is annoying, and that is is balancing with the **equity** account probably has implications I only dimly understand, but makes sense for many starting-balances.
