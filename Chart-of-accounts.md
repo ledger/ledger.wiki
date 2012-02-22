@@ -19,7 +19,7 @@ _I'm experimenting with something like this personally, it works, but it's an im
     expenses:telcom:djp-wind      1; cel phone service
     expenses:utils:hydro          1
     income:djp:dp_services        -1
-    income:lena:lc_pay            -100
+    income:leanna:lc_pay            -100
     liabilities:SecureCap         -40000
 ; name:Secure Capitalist Home Improvement Loan
     liabilities:Mortgage         -160000 ; acct#:1726354
@@ -29,7 +29,7 @@ _I'm experimenting with something like this personally, it works, but it's an im
     liabilities:CapOne:MC         -100
 ; interst_annual:7.4%
     liabilities:parking tickets   -320
-    liabilities:personal:betzy    -1200
+    liabilities:personal:betty    -1200
     assets:home:resale_value      360000 ; estimate
     equity:starting_bal
 
@@ -48,7 +48,7 @@ If this sort of thing were adopted for main-stream use, I could see it being app
 !accounts ./myCofA.ledger 
 </pre>
 
-(instead of !include) or in-line under a block-designator like
+(instead of an !include) and/or in-line under a block-designator like
 
 <pre>
 ~accounts
@@ -57,4 +57,4 @@ this:the:other
 ~end
 </pre>
 
-an it would be good to be able to attach a CofA.ledger file from the command-line, or set it as an environment-variable.
+It would be good to be able to attach a CofA.ledger file from the command-line, or set it as an environment-variable.
