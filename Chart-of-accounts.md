@@ -1,3 +1,4 @@
+<pre>
 ; Chart of Accounts file, to be !included.
 ; this is intended to represent a full CofA, to populate hledger-web-add drop-downs 
 ; and tab-completions, and as a sane place for accounts metadata and starting balances.
@@ -24,3 +25,4 @@
     liabilities:personal:betzy    -1200
     assets:home:resale_value      360000 ; estimate
     equity:starting_bal
+</pre>
