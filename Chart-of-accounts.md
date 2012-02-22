@@ -11,18 +11,19 @@
     assets:PCF:chequing           28000
     assets:RBC:chequing           1 ; account closed ?
     expenses:insurance:home       100 ;StateFarm
-    expenses:telcom:Bell          700
+    expenses:telcom:Bell          700 ;416-123-4567
     expenses:telcom:ISP           1
-    expenses:telcom:djp-wind      1
+    expenses:telcom:djp-wind      1; cel phone
     expenses:utils:hydro          1
     income:djp:dp_services        -1
     income:lena:lc_pay            -100
     liabilities:SecureCap         -40000
-    liabilities:Mortgage         -160000
+    liabilities:Mortgage         -160000 ; Imaginary Mortgage Group inc.
     liabilities:CIBC:DP_line      -12000
     liabilities:CapOne:MC         -100
     liabilities:parking tickets   -320
     liabilities:personal:betzy    -1200
     assets:home:resale_value      360000 ; estimate
     equity:starting_bal
+; this is not a complete CofA
 </pre>
