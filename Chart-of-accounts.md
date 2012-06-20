@@ -1,5 +1,10 @@
 _I'm experimenting with something like this personally, it works, but it's an imperfect solution to a poorly-defined problem_
 
+***
+**Note:** A way of pre-declaring accounts has been introduced since this page was written.
+See [New feature: pre-declaring accounts, payees, commodities and tags](http://groups.google.com/group/ledger-cli/msg/5056282c7d3415a2).
+***
+
 <pre>
 ; Chart of Accounts file, to be !included.
 ; this is intended to represent a full CofA, to populate hledger-web-add drop-downs 
