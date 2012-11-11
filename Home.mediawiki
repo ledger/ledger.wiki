@@ -18,4 +18,4 @@ Welcome to the Ledger wiki - feel free to correct/add information.
 * [[Currency Trading Accounts]]
 * [[Entering Data]] - ways to do it more efficiently
 
-Click [https://github.com/jwiegley/ledger/wiki/_pages Pages] to see a list of all available pages.
+Click [https://github.com/ledger/ledger/wiki/_pages Pages] to see a list of all available pages.
