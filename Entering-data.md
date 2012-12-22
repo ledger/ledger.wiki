@@ -2,5 +2,6 @@ Hints and tips on how to get your transactions into Ledger efficiently.
 
 * [[Getting Started with Vim]]
 * [[Using Sublime Text]]
+* [[Using TextMate]]
 * [[Editing Ledger files with TextWrangler]]
 * [Use a cronjob to automatically enter recurring types of entries](http://joyful.com/darcsden/simon/ledgertools/browse/recurring)
