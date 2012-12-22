@@ -15,6 +15,6 @@ Re-open TextMate.
 
 ### Basic Usage
 
-The bundle provides a couple of tab triggers (see http://manual.macromates.com/en/bundles#tab_triggers) to speed up the process of entering data. To enter a new transaction, position the cursor at the beginning of a line and type `t` followed by `tab`. To enter a new posting, type `p` followed by `tab`. After expansion, you may press `tab` or `shift-tab` to move between the fields.
+The bundle provides a couple of tab triggers (see http://manual.macromates.com/en/bundles#tab_triggers) to speed up the process of entering data. To enter a new transaction, position the cursor at the beginning of a line, type `t` then press Tab. To enter a new posting, type `p` then press Tab. After expansion, you may press Tab or Shift-Tab to move between the fields.
 
-To enter a transaction similar to one that you have already written, type some text, select it and press `cmd-ctrl-E`. The text will be magically replaced by a prototype transaction “matching” the text (this is just a front-end for the `ledger entry` command).
+To enter a transaction similar to one that you have already written, type some text, select it and press Cmd-Ctrl-E. The text will be magically replaced by a prototype transaction “matching” the text (this is just a front-end for the `ledger entry` command).
