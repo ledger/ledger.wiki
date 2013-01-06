@@ -1,4 +1,4 @@
-[TextMate 2](http://github.com/textmate/textmate) is an open-source text editor for OS X. Pre-built binaries are available at https://github.com/textmate/textmate/downloads.
+[TextMate 2](http://github.com/textmate/textmate) is an open-source text editor for OS X. Pre-built binaries are available at http://github.com/textmate/textmate/downloads.
 
 A TextMate bundle for Ledger 3 is available at http://github.com/lifepillar/Ledger.tmbundle. See the [wiki](http://github.com/lifepillar/Ledger.tmbundle/wiki) page for installation instructions.
 
