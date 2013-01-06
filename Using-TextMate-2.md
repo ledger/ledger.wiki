@@ -1,17 +1,6 @@
 [TextMate 2](https://github.com/textmate/textmate) is an open-source text editor for OS X. Pre-built binaries are available at https://github.com/textmate/textmate/downloads.
 
-A TextMate bundle for Ledger 3 is available at https://github.com/lifepillar/Ledger.tmbundle.
-
-### Installation
-
-Open the Terminal and type the following:
-
-    cd ~/Library/Application Support/
-    mkdir -p Avian/Pristine\ Copy/Bundles
-    cd Avian/Pristine\ Copy/Bundles
-    git clone git@github.com:lifepillar/Ledger.tmbundle.git
-
-Re-open TextMate.
+A TextMate bundle for Ledger 3 is available at http://github.com/lifepillar/Ledger.tmbundle. See the [wiki](http://github.com/lifepillar/Ledger.tmbundle/wiki) page for installation instructions.
 
 ### Basic Usage
 
@@ -19,4 +8,6 @@ The bundle provides a couple of tab triggers (see http://manual.macromates.com/e
 
 To enter a transaction similar to one that you have already written, type some text, select it and press Cmd-Ctrl-E. The text will be magically replaced by a prototype transaction “matching” the text (this is just a front-end for the `ledger entry` command).
 
-For more information, please visit the [Ledger.tmbundle wiki](http://github.com/lifepillar/Ledger.tmbundle/wiki).
+TextMate has also support for auto-completion, which can be activated by pressing the Esc key.
+
+The bundle also provides commands to generate several useful reports, customizable through a dialog. For more information, please visit the [Ledger.tmbundle wiki](http://github.com/lifepillar/Ledger.tmbundle/wiki).
