@@ -23,3 +23,8 @@ Ledger also inspire me to implement an accounting/banking system deployed in the
 This is a free system, I do it for free. And the main philosophy is borrowed from John Wiegley.
 
 —Denny(markfilebat@126.com)
+
+We got inspired by Ledger after having used a traditional heavy ledger for several years.
+Ledger brings a straight forward, non-bloated ledger and best of all everything is kept in plain text files, which enables Git revision control.
+
+— [Methmann Photography](http://www.winniemethmann.com/)
