@@ -6,9 +6,11 @@ Ledger has been ported to a few other languages, in case you'd prefer to pursue 
 |"Beancount":beancount|Python|*Active*|Martin Blais|
 |"CL-Ledger":cl-ledger|Common Lisp|Functionally complete, but abandoned|John Wiegley|
 |"sm-Ledger":sm-ledger|SmallTalk|Proof of concept, abandoned|Simon Michael|
+|"Abandon":abandon|Scala|Active as of May 2013|HRJ|
 
 [ledger]http://github.com/jwiegley/ledger
 [hledger]http://hledger.org
 [beancount]http://github.com/jwiegley/beancount
 [cl-ledger]http://github.com/jwiegley/cl-ledger
 [sm-ledger]http://joyful.com/sm-Ledger.st
+[abandon]http://github.com/hrj/abandon
