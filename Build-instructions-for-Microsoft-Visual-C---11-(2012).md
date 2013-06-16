@@ -184,9 +184,11 @@ But you should substitute your own paths, as I reminded you to note in the previ
 sections.
 
 At the command prompt, type 
+
     set BOOST_ROOT=(the path to where you extracted the boost source as I reminded you in the Boost section)
    
 Now run the command
+
     cmake -G "Visual Studio 11"
 
 I really hope this goes well for you.  
@@ -241,6 +243,7 @@ The three files are:
     boost_system-vc110-mt-1_53.dll
 
 Once you have those three files, you should be able to run
+
     ledger --version
   
 Or any of your other favorite ledger commands, and see something good.
