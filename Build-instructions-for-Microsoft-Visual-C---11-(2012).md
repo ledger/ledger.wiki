@@ -220,7 +220,9 @@ for libledger.  Under Configuration Properties, C/C++, General, choose Yes for t
 Compilation option.
 
 Edit the project properties for ledger and for MathTests.  For each one, under Linker, Advanced,
-choose No for "Image Has Safe Exception Handlers".
+choose No for "Image Has Safe Exception Handlers".  
+
+For each one, under Linker, Input, Additional dependencies, add F:\Downloads\DevelopmentTools\mpfr\build.vc10\lib\Win32\Release\mpfr.lib and F:\Downloads\DevelopmentTools\mpir\win\gmp.lib (correcting for the paths you noted for GMP_LIB and MPFR_LIB.)
 
 Finally, build the solution.
 
