@@ -101,7 +101,7 @@ However, thanks to this page produced by Brian Gladman
 MPIR that can be built with MSVC, and is drop-in compatible with GMP.
 
 The MPIR web page is at http://mpir.org/.  I downloaded the source tarball from that page and
-extracted it to my ledger-dependencies directory.  Rename the parent mpir directory to just "mpir".
+extracted it to my ledger-dependencies directory.  Rename the parent mpir directory to just "mpir". You will need to tell CMake that this is GMP_PATH (more on this later.)
 
 Brian Gladman has provided a Visual Studio project that allows this library to be built, but it is a
 Visual Studio 2010 solution.  I couldn't get it to work, but not because it was for 2010 instead of
@@ -112,12 +112,12 @@ and make.bat that work just fine.  Edit configure.bat and change all occurrences
 VS110COMNTOOLS.
 
 Then run the following commands
+
     configure ABI=32
     make
   
 When this finished, in the top-level directory will be a file named mpir.h.  There may or may not
-also be a file named gmp.h (I didn't note this.)  If there isn't, copy mpir.h to gmp.h.  You will
-need to tell CMake that this is GMP_PATH (more on this later.)
+also be a file named gmp.h (I didn't note this.)  If there isn't, copy mpir.h to gmp.h. 
 
 In the mpir/win directory, there is now an mpir.lib.  Copy that to gmp.lib in the same directory.
 You will need to tell CMake that this is GMP_LIB (more on this later.)
