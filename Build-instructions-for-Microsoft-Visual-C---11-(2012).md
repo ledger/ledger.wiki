@@ -160,16 +160,7 @@ later.)
 That is all of the dependencies that you will be able to put together on the Windows platform.
 Ledger can do without the rest of them.  So now it is time to build ledger.
 
-The source code for Ledger can be cloned from github (https://github.com/ledger/ledger).  However, I
-had to make a few source code changes to get it to successfully compile under MSVC.  I assume that
-these source code changes will soon make it into the official repo, but if they haven't, you can
-find my version at https://github.com/code-affinity/ledger, in the msvc-11.0 branch.  I have no
-intention of keeping that branch up-to-date.  I'm sure that it won't be long before those changes
-make it in to the official repository.  
-
-If you want to know if they are in, open the file ledger/src/account.h and look for "boost::bind".
-If you find it, you have the updated code.  If you only find "bind", the update hasn't been applied
-yet.
+The source code for Ledger can be cloned from github (https://github.com/ledger/ledger).  
 
 From a Visual Studio command prompt, cd to the root of the ledger source tree.  
 
