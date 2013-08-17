@@ -9,6 +9,8 @@ compilers might work, but I haven't tried them.
 These instructions assume that you are familiar with the operation of Visual Studio.  Also, you are
 probably pretty patient.
 
+Another windows build process can be found at [ledger-windows-build](https://github.com/maxwell-k/ledger-windows-build).
+
 # Command prompt
 Whenever a compiler command line is used in the procedure below, use the "VS2012 x86 Native Tools
 Command Prompt" that is found in the Start Menu in the Visual Studio 2012 group.  This will ensure
@@ -253,4 +255,3 @@ The boost libraries were at version 1.53.0.
 The MPIR library was at version 2.6.0.
 
 The MPFR library was at version 3.1.2.
-
