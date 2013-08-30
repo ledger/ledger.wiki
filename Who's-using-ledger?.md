@@ -28,3 +28,7 @@ We got inspired by Ledger after having used a traditional heavy ledger for sever
 Ledger brings a straight forward, non-bloated ledger and best of all everything is kept in plain text files, which enables Git revision control.
 
 — [Methmann Photography](http://www.winniemethmann.com/)
+
+I came across Ledger when I was browsing the [suckless](http://suckless.org) website. I had grown tired of managing my finances in LibreOffice spreadsheets and felt that I could find a way that was closer to my preferred workflow (urvxt + tmux). Ledger offered a simple syntax, fail-proof accounting, and accessibility that its competition only dreams of having. Being able to manage my finances over SSH from any computer in the world and produce reports directly in the terminal is amazing. My experience with it has been stellar. I use it on a daily basis to manage my finances. If you organize your accounts well, you can nail down things that are preventing you from saving money or paying on debts. It's really an indispensable tool. Anyone who's serious about their money owes it to themselves to at least try out Ledger.
+
+— Daniel Campbell, [Sporkbox Productions](http://sporkbox.us)
