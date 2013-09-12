@@ -8,7 +8,7 @@ Ledger has been ported to a few other languages, in case you'd prefer to pursue 
 |"sm-Ledger":sm-ledger|SmallTalk|Proof of concept, abandoned|Simon Michael|
 |"Abandon":abandon|Scala|Active as of May 2013|HRJ|
 
-[ledger]http://github.com/jwiegley/ledger
+[ledger]http://github.com/ledger/ledger
 [hledger]http://hledger.org
 [beancount]http://github.com/jwiegley/beancount
 [cl-ledger]http://github.com/jwiegley/cl-ledger
