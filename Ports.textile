@@ -7,6 +7,7 @@ Ledger has been ported to a few other languages, in case you'd prefer to pursue 
 |"CL-Ledger":cl-ledger|Common Lisp|Functionally complete, but abandoned|John Wiegley|
 |"sm-Ledger":sm-ledger|SmallTalk|Proof of concept, abandoned|Simon Michael|
 |"Abandon":abandon|Scala|Active as of May 2013|HRJ|
+|"ledger.pl":ledger.pl|Perl|Active in 2013|dimonf|
 
 [ledger]http://github.com/ledger/ledger
 [hledger]http://hledger.org
@@ -14,3 +15,4 @@ Ledger has been ported to a few other languages, in case you'd prefer to pursue 
 [cl-ledger]http://github.com/jwiegley/cl-ledger
 [sm-ledger]http://joyful.com/sm-Ledger.st
 [abandon]http://github.com/hrj/abandon
+[ledger.pl]https://github.com/dimonf/ledger.pl
