@@ -2,7 +2,7 @@ Ledger's use of plain-text files for input is one of its great strengths, but it
 
 This page is intended as a place to put notes for those who know vim, but are not necessarily vim super-gurus, on how to use Vim with Ledger.
 
-The Ledger source code comes with a [contrib/vim/ directory](https://github.com/jwiegley/ledger/tree/next/contrib/vim)  containing some useful Vim plugins created by Wolfgang Oertl, Stefan Karrmann and Johann Klähn.  You can copy the contents into your .vim directory, or, if you use the popular [pathogen](http://www.vim.org/scripts/script.php?script_id=2332) plugin, into a `bundle/ledger` directory.
+The Ledger source code comes with a [contrib/vim/ directory](https://github.com/ledger/ledger/tree/next/contrib/vim)  containing some useful Vim plugins created by Wolfgang Oertl, Stefan Karrmann and Johann Klähn.  You can copy the contents into your .vim directory, or, if you use the popular [pathogen](http://www.vim.org/scripts/script.php?script_id=2332) plugin, into a `bundle/ledger` directory.
 
 Then add the following to your `.vimrc`:
 
