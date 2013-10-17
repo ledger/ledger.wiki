@@ -6,6 +6,16 @@ The author has been using Ledger to manage his personal finances since its creat
 
 —John Wiegley
 
+I ended up choosing Ledger for our company a few years ago when it was just a tiny startup because of the flexible way Ledger can handle multiple currencies. 
+All the other software I looked at insisted on converting foreign currencies to a base currency at the time of booking and this caused exchange rate issues if you have both expenses and income in multiple currencies.
+Instead, Ledger allows you to keep the balance in a foreign currency, and only convert it when you need to.
+Also, the ability to work with text files and version control is just so much more intuitive to a programmer, the way accountants handle version control really seems primitive by comparison.
+
+By now we have clients in over 40 countries and a serious revenue stream, and ledger is still at the center of it all. The fact that it's all just text files really pays off: We wrote a bunch of ruby scripts to feed in postings from banking software and to convert the output into a format suitable for our tax software.
+This has allowed us to automate almost every part of accounting, while with commercial sofware we would need lots of manual workarounds for our (admittedly non-standard) business.
+
+—Jan M. Faber, [SuperSaaS.com](http://www.supersaas.com)
+
 I’m a college student who just moved from the dorms to an apartment, complete with the myriad of new expenses entailed in growing up. I use Ledger to track my personal finances, including doing some fancy things I haven’t seen in other programs. I work as a contractor, so at the end of the year I get 1099s instead of W-2s, with no taxes taken out by my employers during the year. Using Ledger’s automated transactions feature, taxes are set aside from every paycheck automatically. This frees me from the burden of remembering to take taxes out manually, and keeps me informed as to how much money I really have, versus what my bank balance is.
 
 The flexibility of Ledger’s reporting, and the ease with which I can enter transactions, has made my entry into double-entry accounting a breeze. I can use Assets, Expenses, and Liabilities with the flexibility and glorious power they were meant to have.
