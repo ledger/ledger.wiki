@@ -1,4 +1,3 @@
-Who's using Ledger? (Preview)
 
 If you’re a Ledger user, contribute your story here!
 
@@ -8,7 +7,7 @@ The author has been using Ledger to manage his personal finances since its creat
 
 I ended up choosing Ledger for our company a few years ago when it was just a tiny startup because of the flexible way Ledger can handle multiple currencies. 
 All the other software I looked at insisted on converting foreign currencies to a base currency at the time of booking and this caused exchange rate issues if you have both expenses and income in multiple currencies.
-Instead, Ledger allows you to keep the balance in a foreign currency, and only convert it when you need to.
+Instead, Ledger allows you to keep the balance in a foreign currency and only convert it when you need to.
 Also, the ability to work with text files and version control is just so much more intuitive to a programmer, the way accountants handle version control really seems primitive by comparison.
 
 By now we have clients in over 40 countries and a serious revenue stream, and ledger is still at the center of it all. The fact that it's all just text files really pays off: We wrote a bunch of ruby scripts to feed in postings from banking software and to convert the output into a format suitable for our tax software.
