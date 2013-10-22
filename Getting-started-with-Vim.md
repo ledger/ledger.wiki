@@ -1,3 +1,7 @@
+**Update:** This plugin is now contained in its own repository at https://github.com/ledger/vim-ledger. The files in `contrib/vim` are outdated.
+
+***
+
 Ledger's use of plain-text files for input is one of its great strengths, but it also means that, unless you have tools to help, entering that data in a text editor can be a very time-consuming manual process.  It's therefore worthwhile finding out what can be done in your editor to streamline the creation of Ledger entries.
 
 This page is intended as a place to put notes for those who know vim, but are not necessarily vim super-gurus, on how to use Vim with Ledger.
