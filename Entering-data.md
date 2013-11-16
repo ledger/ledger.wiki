@@ -5,4 +5,4 @@ Hints and tips on how to get your transactions into Ledger efficiently.
 * [[Using TextMate 2]]
 * [[Editing Ledger files with TextWrangler]]
 * [Use a cronjob to automatically enter recurring types of entries](http://joyful.com/darcsden/simon/ledgertools/browse/recurring)
-* [[Emacs ledger mode add-on for automated entry of recurring transactions]]
+* [[Emacs package for automated entry of recurring transactions.]]
