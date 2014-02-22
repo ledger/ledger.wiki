@@ -3,6 +3,7 @@ Ledger has been ported to a few other languages, in case you'd prefer to pursue 
 |_.Project|_.Language|_.Status|Maintainer|
 |"Ledger":ledger|C++|This project! Active|John Wiegley|
 |"HLedger":hledger|Haskell|Active|Simon Michael|
+|"Penny":penny|Haskell|Active|Omari Norman|
 |"Beancount":beancount|Python|Active|Martin Blais|
 |"CL-Ledger":cl-ledger|Common Lisp|Functionally complete, but abandoned|John Wiegley|
 |"sm-Ledger":sm-ledger|SmallTalk|Proof of concept, abandoned|Simon Michael|
@@ -11,7 +12,8 @@ Ledger has been ported to a few other languages, in case you'd prefer to pursue 
 
 [ledger]http://github.com/ledger/ledger
 [hledger]http://hledger.org
-[beancount]http://github.com/jwiegley/beancount
+[penny]http://massysett.github.io/penny/
+[beancount]http://furius.ca/beancount/
 [cl-ledger]http://github.com/jwiegley/cl-ledger
 [sm-ledger]http://joyful.com/sm-Ledger.st
 [abandon]http://github.com/hrj/abandon
