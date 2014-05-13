@@ -2,21 +2,17 @@
 
 You can access it with an IRC client, or through the web via qwebirc: [#ledger](http://hledger.org/irc).
 
-In 2014/5, there have been repeated spam incidents.
-Gather any useful tips for users and channel operators here.
 
-Docs:
+In 2014/5, #ledger is experiencing repeated spam incidents (along with many other channels). Tips:
 
-- [Using the network](http://freenode.net/using_the_network.shtml)
-- [FAQ](http://freenode.net/faq.shtml)
-- [Freenode Chanserv Commands](http://toxin.jottit.com/freenode_chanserv_commands)
+### Users
 
-Users:
+Don't engage with the spambot/spammer.
 
 List Freenode staff currently available to help (cf http://freenode.net/faq.shtml#helpfromstaff):
 `/stat p`
 
-Operators:
+### Operators
 
 Take/drop your operator powers, if you have them:
 `/msg ChanServ [de]op #ledger MYNICK`
