@@ -7,10 +7,19 @@ In 2014/5, #ledger is experiencing repeated spam incidents (along with many othe
 
 ### Users
 
-Don't engage with the spambot/spammer.
+Don't engage with spambots/spammers.
 
-List Freenode staff currently available to help (cf http://freenode.net/faq.shtml#helpfromstaff):
+List #ledger operators who might be able to help:
+`/msg chanserv access #ledger list`
+
+List Freenode staff who might be able to help (cf http://freenode.net/faq.shtml#helpfromstaff):
 `/stat p`
+
+Private message to an operator or staff member:
+`/privmsg NICK MSG...`
+
+Join the #freenode channel to ask for help:
+`/join #freenode`
 
 ### Operators
 
