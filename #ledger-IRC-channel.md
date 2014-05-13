@@ -12,13 +12,13 @@ Don't engage with spambots/spammers.
 List #ledger operators who might be able to help:
 `/msg chanserv access #ledger list`
 
-List Freenode staff who might be able to help (cf http://freenode.net/faq.shtml#helpfromstaff):
+List Freenode staff who [might be able to help](http://freenode.net/faq.shtml#helpfromstaff):
 `/stat p`
 
 Private message to an operator or staff member:
 `/privmsg NICK MSG...`
 
-Join the #freenode channel to ask for help, like everybody else (may or may not do much good):
+Join the #freenode channel to ask for help (may or may not do much good):
 `/join #freenode`
 
 ### Operators
