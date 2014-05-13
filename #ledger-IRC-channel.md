@@ -13,11 +13,19 @@ Docs:
 
 Users:
 
-`/stat p` - list Freenode staff currently available to help. http://freenode.net/faq.shtml#helpfromstaff
+List Freenode staff currently available to help (cf http://freenode.net/faq.shtml#helpfromstaff):
+`/stat p`
 
 Operators:
 
-`/msg chanserv [de]op #ledger MYNICK` - take/drop your operator powers, if you have them
+Take/drop your operator powers, if you have them:
+`/msg ChanServ [de]op #ledger MYNICK`
 
-`/msg chanserv akick #ledger add SPAMNICK | spam` - auto-kick SPAMNICK whenever it enters the channel.
+Auto-kick SPAMNICK whenever it enters the channel:
+`/msg ChanServ akick #ledger add SPAMNICK | spam`
 
+Another way to auto-kickban:
+```
+/msg ChanServ FLAGS #ledger SPAMNICK +b
+/msg ChanServ FLAGS #ledger SPAMUSER!*@*.SPAMDOMAIN.TLD +b
+```
