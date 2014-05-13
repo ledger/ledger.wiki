@@ -2,9 +2,8 @@
 
 You can access it with an IRC client, or through the web via qwebirc: [#ledger](http://hledger.org/irc).
 
-## Channel maintenance notes
-
-2014/5: there have been repeated spam incidents. Gather any useful tips for users and channel operators here.
+In 2014/5, there have been repeated spam incidents.
+Gather any useful tips for users and channel operators here.
 
 Docs:
 
@@ -18,7 +17,7 @@ Users:
 
 Operators:
 
-`/msg chanserv [de]op #ledger MYNICK` - take/drop your operator powers, if you have been granted them
+`/msg chanserv [de]op #ledger MYNICK` - take/drop your operator powers, if you have them
 
 `/msg chanserv akick #ledger add SPAMNICK | spam` - auto-kick SPAMNICK whenever it enters the channel.
 
