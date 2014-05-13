@@ -1,4 +1,4 @@
-`#ledger` on irc.freenode.net is the official chat channel for Ledger, hledger, and possibly other ledger clones.
+`#ledger` on irc.freenode.net is the official chat channel for Ledger, hledger, and possibly other [ledger clones](Ports).
 
 You can access it with an IRC client, or through the web via qwebirc: [#ledger](http://hledger.org/irc).
 
