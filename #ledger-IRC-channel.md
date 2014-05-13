@@ -18,7 +18,7 @@ List Freenode staff who might be able to help (cf http://freenode.net/faq.shtml#
 Private message to an operator or staff member:
 `/privmsg NICK MSG...`
 
-Join the #freenode channel to ask for help:
+Join the #freenode channel to ask for help, like everybody else (may or may not do much good):
 `/join #freenode`
 
 ### Operators
