@@ -7,7 +7,7 @@ In 2014/5, #ledger is experiencing repeated spam incidents (along with many othe
 
 ### Users
 
-Don't engage with spambots/spammers.
+Don't engage with spambots or otherwise stimulate the spammers.
 
 List #ledger operators who might be able to help:
 `/msg chanserv access #ledger list`
