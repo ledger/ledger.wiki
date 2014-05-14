@@ -26,7 +26,7 @@ Join the #freenode channel to ask for help (may or may not do much good):
 Take/drop your operator powers, if you have them:
 `/msg ChanServ [de]op #ledger MYNICK`
 
-Auto-kick SPAMNICK whenever it enters the channel:
+Auto-kick SPAMNICK whenever it enters:
 `/msg ChanServ akick #ledger add SPAMNICK | spam`
 
 Another way to auto-kickban:
