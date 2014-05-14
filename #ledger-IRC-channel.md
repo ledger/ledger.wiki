@@ -19,7 +19,7 @@ List #ledger operators who might be able to help:
 `/msg ChanServ access #ledger list`
 
 List Freenode staff who [might be able to help](http://freenode.net/faq.shtml#helpfromstaff):
-`/stat p`
+`/stats p`
 
 Private message to an operator or staff member:
 `/privmsg nick MSG...`
