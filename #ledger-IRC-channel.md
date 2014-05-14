@@ -7,7 +7,7 @@ In 2014/5, #ledger is experiencing repeated spam incidents (along with many othe
 
 ### Users
 
-Don't engage with spambots or otherwise stimulate the spammers.
+Don't engage with spambots or otherwise stimulate the spammer.
 
 Ignore a spammer's (current) nick: `/ignore SPAMNICK`
 
