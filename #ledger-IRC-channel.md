@@ -39,3 +39,8 @@ Another way to auto-kickban:
 `/msg ChanServ FLAGS #ledger SPAMNICK +b` or
 `/msg ChanServ FLAGS #ledger SPAMUSER!*@*.SPAMDOMAIN.TLD +b`
 
+### Docs
+
+- [Using the network](http://freenode.net/using_the_network.shtml)
+- [FAQ](http://freenode.net/faq.shtml)
+- [Freenode Chanserv Commands](http://toxin.jottit.com/freenode_chanserv_commands)
