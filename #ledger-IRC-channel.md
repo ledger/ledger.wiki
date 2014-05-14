@@ -16,13 +16,13 @@ Get a spammer's (current) ip address: `/whois SPAMNICK`
 Ignore everyone from a specific ip address: `/ignore *!*@*IPADDR`
 
 List #ledger operators who might be able to help:
-`/msg chanserv access #ledger list`
+`/msg ChanServ access #ledger list`
 
 List Freenode staff who [might be able to help](http://freenode.net/faq.shtml#helpfromstaff):
 `/stat p`
 
 Private message to an operator or staff member:
-`/privmsg NICK MSG...`
+`/privmsg nick MSG...`
 
 Join the #freenode channel to ask for help (may or may not do much good):
 `/join #freenode`
@@ -36,11 +36,11 @@ Auto-kick SPAMNICK whenever it enters:
 `/msg ChanServ akick #ledger add SPAMNICK | spam`
 
 Another way to auto-kickban:
-`/msg ChanServ FLAGS #ledger SPAMNICK +b` or
-`/msg ChanServ FLAGS #ledger SPAMUSER!*@*.SPAMDOMAIN.TLD +b`
+`/msg ChanServ flags #ledger SPAMNICK +b` or
+`/msg ChanServ flags #ledger SPAMUSER!*@*.SPAMDOMAIN.TLD +b`
 
 Update the channel topic:
-`/msg chanserv topic[append] #ledger MSG...`
+`/msg ChanServ topic[append] #ledger MSG...`
 
 ### Docs
 
