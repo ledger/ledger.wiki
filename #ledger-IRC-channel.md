@@ -36,7 +36,6 @@ Auto-kick SPAMNICK whenever it enters:
 `/msg ChanServ akick #ledger add SPAMNICK | spam`
 
 Another way to auto-kickban:
-```
-/msg ChanServ FLAGS #ledger SPAMNICK +b
-/msg ChanServ FLAGS #ledger SPAMUSER!*@*.SPAMDOMAIN.TLD +b
-```
+`/msg ChanServ FLAGS #ledger SPAMNICK +b` or
+`/msg ChanServ FLAGS #ledger SPAMUSER!*@*.SPAMDOMAIN.TLD +b`
+
