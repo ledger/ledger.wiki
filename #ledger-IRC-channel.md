@@ -39,6 +39,9 @@ Another way to auto-kickban:
 `/msg ChanServ flags #ledger SPAMNICK +b` or
 `/msg ChanServ flags #ledger SPAMUSER!*@*.SPAMDOMAIN.TLD +b`
 
+Or perhaps this works better:
+`/mode +b SPAMNICK` or `/mode +b SPAMUSER!*@*.SPAMDOMAIN.TLD`
+
 Update the channel topic:
 `/msg ChanServ topic[append] #ledger MSG...`
 
