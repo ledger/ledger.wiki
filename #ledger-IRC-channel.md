@@ -13,7 +13,7 @@ Ignore a spammer's (current) nick: `/ignore SPAMNICK`
 
 Get a spammer's (current) ip address: `/whois SPAMNICK`
 
-Ignore everyone from a specific ip address: `ignore *!*@*IPADDR`
+Ignore everyone from a specific ip address: `/ignore *!*@*IPADDR`
 
 List #ledger operators who might be able to help:
 `/msg chanserv access #ledger list`
