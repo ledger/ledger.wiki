@@ -5,3 +5,4 @@
 * [node-ledger-import](https://github.com/slashdotdash/node-ledger-import)
 * [icsv2ledger](https://github.com/quentinsf/icsv2ledger)
 * [csvToLedger](https://github.com/tazzben/csvToLedger)
+* [bank-csv-to-ledger](https://github.com/bhutley/bank-csv-to-ledger)
