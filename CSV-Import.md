@@ -4,3 +4,4 @@
 * [reckon](https://github.com/cantino/reckon)
 * [node-ledger-import](https://github.com/slashdotdash/node-ledger-import)
 * [icsv2ledger](https://github.com/quentinsf/icsv2ledger)
+* [csvToLedger](https://github.com/tazzben/csvToLedger)
