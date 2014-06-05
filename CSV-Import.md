@@ -6,3 +6,4 @@
 * [icsv2ledger](https://github.com/quentinsf/icsv2ledger)
 * [csvToLedger](https://github.com/tazzben/csvToLedger)
 * [bank-csv-to-ledger](https://github.com/bhutley/bank-csv-to-ledger)
+* [total_recall](https://github.com/eval/total_recall)
