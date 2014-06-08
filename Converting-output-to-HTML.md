@@ -1,1 +1,1 @@
-You may use the [`ledger2html` script]((http://github.com/lifepillar/ledger2html) to produce reports in HTML5 format.
+You may use the [`ledger2html` script](http://github.com/lifepillar/ledger2html) to produce reports in HTML5 format.
