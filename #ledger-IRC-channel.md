@@ -32,15 +32,13 @@ Join the #freenode channel to ask for help (may or may not do much good):
 Take/drop your operator powers, if you have them:
 `/msg ChanServ [de]op #ledger MYNICK`
 
-Auto-kick SPAMNICK whenever it enters:
-`/msg ChanServ akick #ledger add SPAMNICK | spam`
+Ban and/or auto-kick a spammer (one or more of these should work):
 
-Another way to auto-kickban:
-`/msg ChanServ flags #ledger SPAMNICK +b` or
-`/msg ChanServ flags #ledger SPAMUSER!*@*.SPAMDOMAIN.TLD +b`
-
-Or perhaps this works better:
-`/mode +b SPAMNICK` or `/mode +b SPAMUSER!*@*.SPAMDOMAIN.TLD`
+- `/mode #ledger +b NICK`
+- `/mode #ledger +b *!*@HOST` (`/whois NICK` to see the hostname) 
+- `/msg ChanServ flags #ledger NICK +b` or
+- `/msg ChanServ flags #ledger *!*@*.DOMAIN +b`
+- `/msg ChanServ akick #ledger add NICK | spam`
 
 Update the channel topic:
 `/msg ChanServ topic[append] #ledger MSG...`
