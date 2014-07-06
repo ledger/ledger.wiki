@@ -57,7 +57,7 @@ to an 11.0.
 
 From the boost root directory, run each of the following commands:
 
-    b2 link=shared threading=multi --layout-tagged
+    b2 link=shared threading=multi --layout=tagged
     b2 link=shared threading=multi
 
 There will be a lot of warnings that you are using an unknown compiler version.  However, these do
