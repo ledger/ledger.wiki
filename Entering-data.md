@@ -8,3 +8,4 @@ Hints and tips on how to get your transactions into Ledger efficiently.
 * [[Emacs package for automated entry of recurring transactions.]]
 * [[CSV Import]]
 * [[OFX Import]]
+* [[GnuCash Import]]
