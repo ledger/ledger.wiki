@@ -1,4 +1,3 @@
-
 If you’re a Ledger user, contribute your story here!
 
 The author has been using Ledger to manage his personal finances since its creation in September of 2003. Previously I had used Quicken rather heavily, and then Gnucash, but always found there were certain custom reports I wanted that were exceedingly hard to achieve. Plus I was always finding mysteriously unbalanced money, which had to be reconciled into a Misc account. With Ledger, unbalanced sums are impossible, as they produce an error when attempting to parse the ledger file.
@@ -41,3 +40,7 @@ Ledger brings a straight forward, non-bloated ledger and best of all everything 
 I came across Ledger when I was browsing the [suckless](http://suckless.org) website. I had grown tired of managing my finances in LibreOffice spreadsheets and felt that I could find a way that was closer to my preferred workflow (urvxt + tmux). Ledger offered a simple syntax, fail-proof accounting, and accessibility that its competition only dreams of having. Being able to manage my finances over SSH from any computer in the world and produce reports directly in the terminal is amazing. My experience with it has been stellar. I use it on a daily basis to manage my finances. If you organize your accounts well, you can nail down things that are preventing you from saving money or paying on debts. It's really an indispensable tool. Anyone who's serious about their money owes it to themselves to at least try out Ledger.
 
 — Daniel Campbell, [Sporkbox Productions](http://sporkbox.us)
+
+I love Ledger for it's simplicity, syntax and double accounting. I was trying to use a lot software for personal finance accounting (kmymoney, aqbanking, grisbi, cab, gnucash), but ledger is more convenient for me. I use it on a daily basis to manage my finances for about 7-8 years and recommend it to use for others.
+
+— [Sergey Bronnikov](https://bronevichok.ru)
