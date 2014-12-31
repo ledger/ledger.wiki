@@ -6,6 +6,7 @@ Ledger has been ported to a few other languages, in case you'd prefer to pursue 
 |"Penny":penny|Haskell|Active|Omari Norman|
 |"Beancount":beancount|Python|Active|Martin Blais|
 |"Abandon":abandon|Scala|Active|Harshad RJ|
+|"Go Ledger":go-ledger|Active|Chris Howey|
 |"ledger.pl":ledger.pl|Perl|Active in 2013|dimonf|
 |"CL-Ledger":cl-ledger|Common Lisp|Functionally complete, but abandoned|John Wiegley|
 |"sm-Ledger":sm-ledger|SmallTalk|Proof of concept, abandoned|Simon Michael|
@@ -18,3 +19,4 @@ Ledger has been ported to a few other languages, in case you'd prefer to pursue 
 [sm-ledger]https://gist.github.com/simonmichael/bb611dba654ccb1573e1
 [abandon]http://github.com/hrj/abandon
 [ledger.pl]https://github.com/dimonf/ledger.pl
+[go-ledger]https://github.com/howeyc/ledger
