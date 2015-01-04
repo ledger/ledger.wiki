@@ -1,7 +1,7 @@
 # Introduction
-It is actually not very hard to get ledger built under Cygwin (a Unix-like environment that runs under Microsoft Windows.)  For the most part, the process is as simple as cloning ledger, installing dependent packages, running CMake to generate build files, and then using the ledger acprep utility to build and install ledger.
+It is actually not very hard to get ledger built under Cygwin (a Unix-like environment that runs under Microsoft Windows.)  For the most part, the process is as simple as cloning ledger, installing dependent packages, and then using the ledger acprep utility to build and install ledger.
 
-These notes were prepared in June 2013, when Ledger was at version 3.0 20130529.
+These notes were initially prepared in June 2013, when Ledger was at version 3.0 20130529. And adapted after ledgers cmake configuration was adapted 20150104 to install out of the box under cygwin at Ledger version 3.1.
 
 # Dependencies
 Using the Cygwin setup program, install the following packages, if they are not already installed:
@@ -9,7 +9,7 @@ Using the Cygwin setup program, install the following packages, if they are not 
 * git
 * gcc
 * cmake
-* libboost1.53 (or later)
+* libboost1.53 (or later, currentl libboost is at 1.55)
 * gmp
 * mpfr
 * gettext
@@ -29,16 +29,15 @@ This is as easy as
 
     git clone https://github.com/ledger/ledger.git
 
-# Building
-Don't start right away using the acprep utility.  Instead, explicitly create Unix-style makefiles using the following command from the top-level of your ledger source tree:
+# First time installation
+Run 
 
-    cmake -G "Unix Makefiles"
+    ./acprep gitclean
+    ./acprep config
 
-This is when you will find out if you have all of the dependent libraries installed.  This is the most difficult part of the process.  CMake can be finicky.  I'm no expert -- I just kept going back to Cygwin setup, installing likely-sounding packages, and repeating the CMake step until it announced success.
+This is when you will find out if you have all of the dependent libraries installed.  This is the most difficult part of the process.  CMake (which is called by the ./acprep config) can be finicky.  If this step is not succesful and still some dependencies are missing, then go back to Cygwin setup, install missing packages, and repeat above steps until config is succesful and all necessary dependencies are found.
 
-I think I have something that has recently gone wrong with my Cygwin installation.  When scripts create new directories, it creates them with 000 permissions, and then the scripts fail when they need to populate those directories.  I doubt this will happen to you.  If it does, my naive solution has been to re-run the Cygwin shell as administrator.
-
-Then you run
+If all is well run
 
     ./acprep update
 
@@ -52,7 +51,16 @@ Finally, you can install ledger to the standard location by running
 
 This will put ledger in /usr/local/bin/ledger.
 
+# Subsequent installs, get latest software and build it
+
+The following command does it all:
+
+    ./acprep update
+
 # Issues you might run into
+
+## Can't find the libledger-3.dll
+When ledger is called from a location other then the directory where it was compiled, it can not find the libledger-3.dll. Usually this is installed in /usr/local/lib. Make sure this path is added to the PATH environment variable by editing your .bashrc. This fixes this.
 
 ## The process fork error
 On two occasions when I built Ledger under Cygwin, I encountered a "process fork error".  See http://cygwin.wikia.com/wiki/Rebaseall.  The solution is to do a "rebase all" as described in that article.
