@@ -9,6 +9,7 @@ Using the Cygwin setup program, install the following packages, if they are not 
 * git
 * gcc
 * cmake
+* make
 * libboost1.53 (or later, currentl libboost is at 1.55)
 * gmp
 * mpfr
