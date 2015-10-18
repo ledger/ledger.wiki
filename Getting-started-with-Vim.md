@@ -31,6 +31,7 @@ To do this, create a `ledger.snippets` file in your snippets directory containin
         `system("date +%Y/%m/%d")` ${1:transaction}
             ${2:account}	${3:value}
             ${4}
+    endsnippet
 
 Note: Snippets require the lines after the 'snippet' line to begin with a tab, which, of course, isn't visible above.  You can add any extra spaces you want on each line after the tab.
 
