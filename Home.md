@@ -2,4 +2,4 @@
 
 Ledger is written in C++. [Contributions welcome!](http://ledger-cli.org/contribute.html)
 
-*See the sidebar for help and other topics —&gt;*
+**See the sidebar for help and other topics —&gt;**
