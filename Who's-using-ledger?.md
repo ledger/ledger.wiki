@@ -44,3 +44,7 @@ I came across Ledger when I was browsing the [suckless](http://suckless.org) web
 I love Ledger for it's simplicity, syntax and double accounting. I was trying to use a lot software for personal finance accounting (kmymoney, aqbanking, grisbi, cab, gnucash), but ledger is more convenient for me. I use it on a daily basis to manage my finances for about 7-8 years and recommend it to use for others.
 
 — [Sergey Bronnikov](https://bronevichok.ru)
+
+I earn and spend money in different countries and ledger has been the only tool that has enabled me to successfully manage my finances in a single unified way. Other software can do it, but not seamlessly. The tool set it provides means I can quickly answer any question I have about my money.   
+
+- [Alex Johnstone](https://alexjj.com)
