@@ -47,4 +47,4 @@ I love Ledger for it's simplicity, syntax and double accounting. I was trying to
 
 I earn and spend money in different countries and ledger has been the only tool that has enabled me to successfully manage my finances in a single unified way. Other software can do it, but not seamlessly. The tool set it provides means I can quickly answer any question I have about my money.   
 
-- [Alex Johnstone](https://alexjj.com)
+— [Alex Johnstone](https://alexjj.com)
