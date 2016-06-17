@@ -1,8 +1,8 @@
 The build process on MSYS2 is a lot easier than manually installing
 Boost and using Visual Studio, in my opinion. However, the source was
 not set up to build properly in this environment. When running make in
-a standard MSYS2/MinGW32 environment, WIN32 is not set, but _WIN32
-and (maybe) __WIN32__ are. Checking these along with the unqualified
+a standard MSYS2/MinGW32 environment, `WIN32` is not set, but `_WIN32`
+and (maybe) `__WIN32__` are. Checking these along with the unqualified
 version catches all the varieties of Windows builds.
 
 t_value's header was not set up to properly import the strptime
