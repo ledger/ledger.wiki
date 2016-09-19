@@ -1,5 +1,14 @@
 **UPDATE: September 2016**: The instructions shown here are obsolete and do not work as presented. See the [bug report](http://bugs.ledger-cli.org/show_bug.cgi?id=1166) for a small patch that will allow the process below to succeed. As explained in the bug report, Ledger built in this way will *not* pass all of its tests. Whether it may return incorrect information in a real-world setting is unknown.
 
+Given these issues, users with the latest version of Windows 10 have an alternative to cygwin. Install the [Windows Subsystem for Linux](https://msdn.microsoft.com/en-us/commandline/wsl/install_guide) and then simply follow the installation instructions for Ubuntu, namely:
+
+    $ sudo apt-get install git
+    $ git clone git://github.com/ledger/ledger.git
+    $ cd ledger 
+    $ git checkout -b master origin/master  # Gives you the latest stable version - skip for the bleeding-edge version
+    $ ./acprep dependencies
+    $ ./acprep update
+
 ---
 
 # Introduction
