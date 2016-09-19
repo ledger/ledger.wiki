@@ -1,4 +1,6 @@
 # Introduction
+**UPDATE: September 2016**: The instructions shown here are obsolete and do not work as presented. See the [bug report](http://bugs.ledger-cli.org/show_bug.cgi?id=1166) for a small patch that will allow the process below to succeed. As explained in the bug report, Ledger built in this way will *not* pass all of its tests. Whether it may return incorrect information in a real-world setting is unknown.
+
 It is actually not very hard to get ledger built under Cygwin (a Unix-like environment that runs under Microsoft Windows.)  For the most part, the process is as simple as cloning ledger, installing dependent packages, and then using the ledger acprep utility to build and install ledger.
 
 These notes were initially prepared in June 2013, when Ledger was at version 3.0 20130529. And adapted after ledgers cmake configuration was adapted 20150104 to install out of the box under cygwin at Ledger version 3.1.
