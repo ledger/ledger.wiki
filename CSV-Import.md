@@ -8,3 +8,4 @@
 * [bank-csv-to-ledger](https://github.com/bhutley/bank-csv-to-ledger)
 * [total_recall](https://github.com/eval/total_recall)
 * [banks2ledger](https://github.com/tomszilagyi/banks2ledger)
+* [into-ledger](https://github.com/manishrjain/into-ledger)
