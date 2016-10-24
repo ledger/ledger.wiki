@@ -1,5 +1,7 @@
 # Convert a CSV file (comma separated values) from your bank into ledger format
 
+Don't forget [`ledger convert`](http://www.ledger-cli.org/3.0/doc/ledger3.html#The-convert-command)!
+
 * [CSV2Ledger](https://github.com/jwiegley/CSV2Ledger)
 * [reckon](https://github.com/cantino/reckon)
 * [node-ledger-import](https://github.com/slashdotdash/node-ledger-import)
