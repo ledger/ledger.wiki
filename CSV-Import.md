@@ -8,7 +8,7 @@ Don't forget [`ledger convert`](http://www.ledger-cli.org/3.0/doc/ledger3.html#T
 * [icsv2ledger](https://github.com/quentinsf/icsv2ledger) *python*
 * [banks2ledger](https://github.com/tomszilagyi/banks2ledger) *clojure*
 * [into-ledger](https://github.com/manishrjain/into-ledger) *go*
-* [total_recall](https://github.com/eval/total_recall) *ruby*
+* [total_recall](https://gitlab.com/eval/total_recall/tree/master#totalrecall-) *ruby*
 
 ## not as active (last commit over 1 year ago)
 * [csvToLedger](https://github.com/tazzben/csvToLedger)
