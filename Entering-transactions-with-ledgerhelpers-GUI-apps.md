@@ -1,6 +1,6 @@
 [ledgerhelpers](https://github.com/Rudd-O/ledgerhelpers) are small single-purpose programs to help you enter transactions much more quickly than typing them using a text editor.
 
-* Enter simple purchases and other two-line items with [buy](https://github.com/Rudd-O/ledgerhelpers/blob/master/bin/buy).
+* ~Enter simple purchases and other two-line items with [buy](https://github.com/Rudd-O/ledgerhelpers/blob/master/bin/buy).~ (Missing. See https://github.com/Rudd-O/ledgerhelpers for alternatives.)
 * Enter multiline transactions with [addtrans](https://github.com/Rudd-O/ledgerhelpers/blob/master/bin/addtrans).
 * Update your price quotes with [updateprices](https://github.com/Rudd-O/ledgerhelpers/blob/master/bin/updateprices).
 * Record multi-currency ATM withdrawals with [withdraw-cli](https://github.com/Rudd-O/ledgerhelpers/blob/master/bin/withdraw-cli).
