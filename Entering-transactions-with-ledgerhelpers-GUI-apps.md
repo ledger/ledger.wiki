@@ -6,6 +6,6 @@
 * Record multi-currency ATM withdrawals with [withdraw-cli](https://github.com/Rudd-O/ledgerhelpers/blob/master/bin/withdraw-cli).
 * Record FIFO stock or commodity sales with [sellstock-cli](https://github.com/Rudd-O/ledgerhelpers/blob/master/bin/sellstock).
 * Interactively clear transactions with [cleartrans-cli](https://github.com/Rudd-O/ledgerhelpers/blob/master/bin/cleartrans-cli).
-* Keep your ledger chronologically sorted with [sottrans-cli](https://github.com/Rudd-O/ledgerhelpers/blob/master/bin/sorttrans-cli).
+* Keep your ledger chronologically sorted with [sorttrans-cli](https://github.com/Rudd-O/ledgerhelpers/blob/master/bin/sorttrans-cli).
 
 All the ledgerhelpers have been designed with fast data entry in mind, and they will remember or evoke existing data as needed, to help you minimize typing and mental drudgery.  They all have launcher icons in your desktop environment -- this makes it very easy to add icons or shortcuts for them, so you can run them on the spot.
