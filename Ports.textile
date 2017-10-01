@@ -21,4 +21,4 @@ Ledger has been ported to a few other languages, in case you'd prefer to pursue 
 [abandon]http://github.com/hrj/abandon
 [ledger.pl]https://github.com/dimonf/ledger.pl
 [go-ledger]https://github.com/howeyc/ledger
-[https://github.com/sn127/tackler/]https://github.com/sn127/tackler/
+[tackler]https://github.com/sn127/tackler/
