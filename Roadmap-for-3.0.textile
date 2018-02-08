@@ -1,3 +1,7 @@
+This page is deprecated since the release of version 3.0 and remains here for historical purposes
+
+---
+
 The next major version is getting very close, which will be 3.0.0.
 
 h2. Open Issues
