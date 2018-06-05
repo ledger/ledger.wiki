@@ -40,7 +40,7 @@ Andrew Cantino has a csv import script that learns what your accounts are:
 
 -----
 
-https://github.com/rcaputo/vim-ledger_x is an interactive posting reconciler for Vim.
+"https://github.com/rcaputo/vim-ledger_x":https://github.com/rcaputo/vim-ledger_x is an interactive posting reconciler for Vim.
 * Potential offsets are highlighted.
 * Unbalanced reconciliations are prohibited.
 * Offsetting postings are tagged so they can be found, reported on, or undone together later.
