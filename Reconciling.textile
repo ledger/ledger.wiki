@@ -37,3 +37,10 @@ I've got a "similar (Haskell) script":http://www.khjk.org/log/2009/oct/ledger.ht
 Andrew Cantino has a csv import script that learns what your accounts are: 
 * http://blog.andrewcantino.com/post/1503439483/command-line-accounting-with-ledger-and-reckon
 * http://github.com/iterationlabs/reckon
+
+-----
+
+https://github.com/rcaputo/vim-ledger_x is an interactive posting reconciler for Vim.
+* Potential offsets are highlighted.
+* Unbalanced reconciliations are prohibited.
+* Offsetting postings are tagged so they can be found, reported on, or undone together later.
