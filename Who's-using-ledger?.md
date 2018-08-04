@@ -48,3 +48,7 @@ I love Ledger for it's simplicity, syntax and double accounting. I was trying to
 I earn and spend money in different countries and ledger has been the only tool that has enabled me to successfully manage my finances in a single unified way. Other software can do it, but not seamlessly. The tool set it provides means I can quickly answer any question I have about my money.   
 
 — [Alex Johnstone](https://alexjj.com)
+
+ledger has been [packaged](https://src.fedoraproject.org/rpms/ledger) and distributed in [Fedora](https://getfedora.org/) since at least Fedora 12 (2010).  Fedora now [tracks its public budget](https://pagure.io/fedora-budget) using ledger to allow for ease of update, transparency, and version control.  This leverages our existing tools and infrastructure and allows us to produce the reports at [budget.fedoraproject.org](https://budget.fedoraproject.org/budget/FY19/overall.html)
+
+— [Brian Exelbierd, Fedora Community Action and Impact Coordinator](https://docs.fedoraproject.org/en-US/council/fcaic/)
