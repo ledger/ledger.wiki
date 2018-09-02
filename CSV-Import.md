@@ -7,6 +7,7 @@ Don't forget [`ledger convert`](http://www.ledger-cli.org/3.0/doc/ledger3.html#T
 * [banks2ledger](https://github.com/tomszilagyi/banks2ledger) *clojure*
 * [into-ledger](https://github.com/manishrjain/into-ledger) *go*
 * [total_recall](https://gitlab.com/eval/total_recall/tree/master#totalrecall-) *ruby*
+* [mint2ledger](https://github.com/dimagog/mint2ledger) *go*. Imports transactions from [Mint.com](mint.com)
 
 ## not as active (last commit over 1 year ago)
 * [reckon](https://github.com/cantino/reckon) *ruby* (some recent activity, but looking for a maintainer)
