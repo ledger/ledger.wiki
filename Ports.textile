@@ -7,7 +7,7 @@ Ledger has been ported to a few other languages, in case you'd prefer to pursue 
 |"Beancount":beancount|Python|Active|Martin Blais|
 |"Abandon":abandon|Scala|Active|Harshad RJ|
 |"Go Ledger":go-ledger|Go|Active|Chris Howey|
-|"Tackler":tackler|Scala|Active|Jani Averbach|
+|"Tackler":tackler|Scala|Active|35V LG84|
 |"ledger.pl":ledger.pl|Perl|Active in 2013|dimonf|
 |"CL-Ledger":cl-ledger|Common Lisp|Functionally complete, but abandoned|John Wiegley|
 |"sm-Ledger":sm-ledger|SmallTalk|Proof of concept, abandoned|Simon Michael|
@@ -21,4 +21,4 @@ Ledger has been ported to a few other languages, in case you'd prefer to pursue 
 [abandon]http://github.com/hrj/abandon
 [ledger.pl]https://github.com/dimonf/ledger.pl
 [go-ledger]https://github.com/howeyc/ledger
-[tackler]https://github.com/sn127/tackler/
+[tackler]https://gitlab.com/e257/accounting/tackler
