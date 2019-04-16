@@ -2,7 +2,7 @@ List of resources that explain the Ledger Python bindings.
 
 ## Sample Code
 
-Sample code is available [here](https://github.com/ledger/ledger/tree/master/python).
+Sample code is available [here](https://github.com/ledger/ledger/tree/master/python). The sample code uses Python 2.
 
 ## Open Questions
 
