@@ -11,4 +11,5 @@ Answering the questions below will automatically add content to this page.
 Currently open questions:
 
 - do Python bindings work on Windows?
+- are bindings supported in Python 3?
 - skeleton of available objects/functions
