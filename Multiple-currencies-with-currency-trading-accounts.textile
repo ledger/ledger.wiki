@@ -1,6 +1,6 @@
 Currency trading accounts allows one to keep track of currency gains and losses at any instant of time.  
 This means that for any given period, the balance sheet will change by the profit earned during that period.
-For a fuller description of currency trading accounts and their motivation see "here":http://www.mathstat.dal.ca/~selinger/accounting/tutorial.html#4.
+For a fuller description of currency trading accounts and their motivation see "here":http://www.mathstat.dal.ca/~selinger/accounting/tutorial.html#4.  Do note that though we talk about "currency" trading accounts here, this same technique works for all commodities, not just currencies.
 
 We'll start by banking 10,000 Australian dollars.
 <pre>
