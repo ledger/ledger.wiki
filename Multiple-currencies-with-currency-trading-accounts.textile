@@ -90,7 +90,7 @@ $ ledger -X AUD -f invoice.dat bal income expenses currency
 As you can see our currency gain (unrealized) has fallen from $100 to $50 as the exchange rate has moved again.
 However at all times our balance sheet matched our income statement.
 
-Note that the currency "gain" is denoted by a negative number, since it is a kind of income, and increases in income are negative.  If you want to report the gain in the income statement as a positive number, then use the ``--invert`` option:
+Note that the currency "gain" is denoted by a negative number, since it is a kind of income, and increases in income are negative.  If you want to report the gain in the income statement as a positive number, then use the <code>--invert</code> option:
 
 <pre>
 <code>
