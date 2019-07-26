@@ -11,10 +11,11 @@ same technique works for all commodities, not just currencies.
 
 We'll start by banking 10,000 Australian dollars.
 
+```
     2009/01/01 First sale
             Income:Sales                            -10000.00 AUD
             Assets:Bank                              10000.00 AUD
-
+```
 \
 Now on the first of February we'll receive a bill 1,000 euros for
 Marketing.\
@@ -33,8 +34,9 @@ currency trading accounts, and record them as tuples like "AUD:EUR" and
 \
 Now on the 15th of February the Euro will only be worth \$1.90.
 
+```
     P 2009/02/15 EUR 1.90 AUD
-
+```
 \
 Now let's look at our balance sheet with the euro liability transformed
 into Australian dollars.\
@@ -72,12 +74,14 @@ be worth \$1.95.\
 Again note that route all of our currency conversions through our
 trading account.
 
+```
     P 2009/03/01 EUR 1.95 AUD
     2009/03/01 Pay Marketing Invoice (1 EUR = 1.95 AUD)
             Assets:Bank                              -1950.00 AUD
             Equity:Trading:Currency:AUD:EUR           1950.00 AUD
             Equity:Trading:Currency:EUR:AUD          -1000.00 EUR
             Liabilities:Accounts Payable:EUR          1000.00 EUR
+```
 
 Here is the balance sheet
 
