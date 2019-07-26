@@ -109,7 +109,7 @@ However at all times our balance sheet matched our income statement.
 Note that the currency "gain" is denoted by a negative number, since it
 is a kind of income, and increases in income are negative. If you want
 to report the gain in the income statement as a positive number, then
-use the <code>---invert</code> option:
+use the `--invert` option:
 
 ```
     $ ledger -X AUD -f invoice.dat bal income expenses currency --invert
