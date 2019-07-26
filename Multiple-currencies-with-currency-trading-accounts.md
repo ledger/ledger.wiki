@@ -20,7 +20,7 @@ We'll start by banking 10,000 Australian dollars.
 Now on the first of February we'll receive a bill 1,000 euros for
 Marketing.\
 The key point is that we route all of our currency trades through the
-currency trading accounts, and record them as tuples like "AUD:EUR" and
+currency trading accounts, and record them as pairs like "AUD:EUR" and
 "EUR:AUD" to denote which currency they are being converted from and to.
 
 ```
