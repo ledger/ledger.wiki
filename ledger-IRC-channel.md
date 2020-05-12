@@ -1,6 +1,6 @@
 `#ledger` on irc.freenode.net is the official chat channel for Ledger, hledger, and possibly other [ledger clones](Ports).
 
-You can access it with an IRC client, or through the web via qwebirc: [#ledger](http://hledger.org/irc).
+You can access it with an IRC client, or through the web via qwebirc: [#ledger](http://hledger.org/irc) (No longer available).
 
 
 In 2014/5, #ledger is experiencing repeated spam incidents (along with many other channels). Tips:
