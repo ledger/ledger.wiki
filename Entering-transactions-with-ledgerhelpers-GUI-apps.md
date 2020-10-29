@@ -4,7 +4,7 @@
 * Enter multiline transactions with [addtrans](https://github.com/Rudd-O/ledgerhelpers/blob/master/bin/addtrans).
 * Update your price quotes with [updateprices](https://github.com/Rudd-O/ledgerhelpers/blob/master/bin/updateprices).
 * Record multi-currency ATM withdrawals with [withdraw-cli](https://github.com/Rudd-O/ledgerhelpers/blob/master/bin/withdraw-cli).
-* Record FIFO stock or commodity sales with [sellstock-cli](https://github.com/Rudd-O/ledgerhelpers/blob/master/bin/sellstock).
+* Record FIFO stock or commodity sales with [sellstock-cli](https://github.com/Rudd-O/ledgerhelpers/blob/master/bin/sellstock-cli).
 * Interactively clear transactions with [cleartrans-cli](https://github.com/Rudd-O/ledgerhelpers/blob/master/bin/cleartrans-cli).
 * Keep your ledger chronologically sorted with [sorttrans-cli](https://github.com/Rudd-O/ledgerhelpers/blob/master/bin/sorttrans-cli).
 
