@@ -56,4 +56,4 @@ ledger has been [packaged](https://src.fedoraproject.org/rpms/ledger) and distri
 I have discovered ledger via Emacs: there was an ob-ledger extension and I got curious. Then I immediately started working on a pipeline to go from my bank CSV to the nice graphs I saw [somewhere online](https://www.sundialdreams.com/report-scripts-for-ledger-cli-with-gnuplot/). 
 Now I take care periodically of my finances via Org Mode: that was a life improvement! Thanks John for sharing your software, it makes the day of a lot of people included me :)
 
-— [Andrea](ag91.github.io/)
+— [Andrea](https://ag91.github.io/)
