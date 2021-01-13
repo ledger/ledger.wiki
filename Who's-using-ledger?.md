@@ -52,3 +52,8 @@ I earn and spend money in different countries and ledger has been the only tool 
 ledger has been [packaged](https://src.fedoraproject.org/rpms/ledger) and distributed in [Fedora](https://getfedora.org/) since at least Fedora 12 (2010).  Fedora now [tracks its public budget](https://pagure.io/fedora-budget) using ledger to allow for ease of update, transparency, and version control.  This leverages our existing tools and infrastructure and allows us to produce the reports at [budget.fedoraproject.org](https://budget.fedoraproject.org/budget/fy19/overall.html)
 
 — [Brian Exelbierd, Fedora Community Action and Impact Coordinator](https://docs.fedoraproject.org/en-US/council/fcaic/)
+
+I have discovered ledger via Emacs: there was an ob-ledger extension and I got curious. Then I immediately started working on a pipeline to go from my bank CSV to the nice graphs I saw [somewhere online](https://www.sundialdreams.com/report-scripts-for-ledger-cli-with-gnuplot/). 
+Now I take care periodically of my finances via Org Mode: that was a life improvement! Thanks John for sharing your software, it makes the day of a lot of people included me :)
+
+— [Andrea](ag91.github.io/)
