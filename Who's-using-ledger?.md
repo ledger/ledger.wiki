@@ -57,3 +57,7 @@ I have discovered ledger via Emacs: there was an ob-ledger extension and I got c
 Now I take care periodically of my finances via Org Mode: that was a life improvement! Thanks John for sharing your software, it makes the day of a lot of people included me :)
 
 — [Andrea](https://ag91.github.io/)
+
+I've had several attempts at using Ledger from very early on, as I knew John from the Emacs community. However, this most recent attempt has stuck and I have been maintaining my current Ledger journal files since 2014. With the help of Ledger, and the discipline that tracking my accounts and spending it encouraged, I was able to get out of a very large amount of student debt, medical debt, and other collections that ensued during some rough stages in my life in a very short amount of time. Accurately tracking these things made me confront them and then figure out what I needed to do to be in a better state. Since then, it has been essentially to track my progress and make plans.
+
+- [Travis](https://github.com/travisbhartwell/)
