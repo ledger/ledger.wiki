@@ -18,7 +18,7 @@ Ledger has been ported to a few other languages, in case you'd prefer to pursue 
 [ledger]http://github.com/ledger/ledger
 [hledger]http://hledger.org
 [penny]http://massysett.github.io/penny/
-[beancount]http://furius.ca/beancount/
+[beancount]https://github.com/beancount/beancount
 [cl-ledger]https://github.com/ledger/cl-ledger
 [sm-ledger]https://gist.github.com/simonmichael/bb611dba654ccb1573e1
 [abandon]http://github.com/hrj/abandon
