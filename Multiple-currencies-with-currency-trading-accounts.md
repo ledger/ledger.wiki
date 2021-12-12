@@ -117,4 +117,5 @@ $ ledger -X AUD -f invoice.dat bal income expenses currency --invert
         -2000.00 AUD  Expenses:Marketing
         10000.00 AUD  Income:Sales
 --------------------
+         8050.00 AUD
 ```
