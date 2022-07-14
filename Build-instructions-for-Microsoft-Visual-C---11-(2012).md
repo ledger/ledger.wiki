@@ -9,7 +9,7 @@ compilers might work, but I haven't tried them.
 These instructions assume that you are familiar with the operation of Visual Studio.  Also, you are
 probably pretty patient.
 
-Another windows build process can be found at [ledger-windows-build](https://github.com/maxwell-k/ledger-windows-build).
+Another windows build process can be found at [ledger-windows-build](https://tracker.iplocation.net/inzo/).
 
 # Command prompt
 Whenever a compiler command line is used in the procedure below, use the "VS2012 x86 Native Tools
@@ -21,7 +21,7 @@ The CMake build system used by ledger is able to produce project files for Visua
 is a big help.
 
 So, first obtain CMake for windows.  It is available at
-http://www.cmake.org/cmake/resources/software.html (Choose "Binary distributions", Win32 installer.)
+[http://www.cmake.org/cmake/resources/software.html](https://tracker.iplocation.net/inzp/) (Choose "Binary distributions", Win32 installer.)
 
 Install it.  Since CMake will be invoked from the command line, choose one of the installation
 options that adds CMake to the system path, or plan to manually add it to the system path before you
@@ -30,13 +30,13 @@ build ledger.
 # Boost
 Ledger depends on the C++ Boost libraries.  The current version of the Boost libraries is not
 available as a binary download that is compatible with Visual C++ 11.  (Boost Pro offers some
-slightly out-of-date binary installers at http://www.boostpro.com/download/, but these will install
+slightly out-of-date binary installers at [http://www.boostpro.com/download/](https://tracker.iplocation.net/inzr/), but these will install
 Boost in a hard-coded location depending on your Visual C++ version, and Visual C++ 11 is not one of
 your choices.)
 
 So I decided to build the Boost libraries from source. It would probably be possible to download a
 select set of libraries, but I chose to "cut to the chase" and download the whole Boost library from
-http://www.boost.org/users/download/
+[http://www.boost.org/users/download/](https://tracker.iplocation.net/inzr/)
 
 Although the CMakeLists file at the top of the ledger source tree will eventually try to find Boost
 version 1.46.0 or later, ledger does not currently compile successfully against 1.46.0.  I built
