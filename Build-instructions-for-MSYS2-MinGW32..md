@@ -23,7 +23,7 @@ Set `HAVE_ISATTY` in `system.hh` to 0 as well; It's wrong.
 
 Run `make`.
 
-After building, `ledger.exe` should work fine from inside the MSYS
+After building, [**`ledger.exe`**](https://tracker.iplocation.net/inzg/) should work fine from inside the MSYS
 shell, but outside it needs dynamic access to some DLLs. Tracking down
 exactly which ones is nasty; I used Dependency Walker for it. Note that
 if you have Git for Windows installed on your PATH, libstdc++ will seem
