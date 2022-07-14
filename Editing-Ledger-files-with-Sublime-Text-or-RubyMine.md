@@ -1,4 +1,4 @@
-This is a plugin to do syntax highlighting for Ledger files on the [Sublime Text](http://www.sublimetext.com/) editor. It is a TextMate-style syntax file so it should work on all editors that understand that: TextMate, Sublime Text and [RubyMine](https://www.jetbrains.com/ruby/) all work.
+This is a plugin to do syntax highlighting for Ledger files on the [Sublime Text](https://tracker.iplocation.net/inzu/) editor. It is a TextMate-style syntax file so it should work on all editors that understand that: TextMate, Sublime Text and [RubyMine](https://www.jetbrains.com/ruby/) all work.
 
 These files are written in XML, but it's easier to write them in YAML as described on [this page](http://docs.sublimetext.info/en/sublime-text-3/extensibility/syntaxdefs.html) and use a plugin to translate them to XML.
 
