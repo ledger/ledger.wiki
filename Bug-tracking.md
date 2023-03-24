@@ -1,6 +1,8 @@
 # Bug tracking
 
-ledger uses a Bugzilla instance at http://bugs.ledger-cli.org/ to track bug reports and feature requests.
+ledger uses a [GitHub Issues](https://github.com/ledger/ledger/issues) to track bug reports and feature requests.
+
+<!--
 
 ## Meaning of the status of closed bugs
 
@@ -9,3 +11,5 @@ ledger uses a Bugzilla instance at http://bugs.ledger-cli.org/ to track bug repo
 * CLOSED means it's tested, that (ideally) a test case has been added, and that nothing else needs to be done
 
 So in most cases, the status would move from RESOLVED to VERIFIED to CLOSED.
+
+-->
