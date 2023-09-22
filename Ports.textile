@@ -12,7 +12,7 @@ Ledger has been ported to a few other languages, in case you'd prefer to pursue 
 |"ledger.pl":ledger.pl|Perl|Active in 2013|dimonf|
 |"CL-Ledger":cl-ledger|Common Lisp|Functionally complete, but abandoned|John Wiegley|
 |"sm-Ledger":sm-ledger|SmallTalk|Proof of concept, abandoned|Simon Michael|
-|"rust_ledger":rust_ledger|Rust|Active|Eric Crowder|
+|"rust_ledger":rust_ledger|Rust|Abandoned|Eric Crowder|
 |"nledger":nledger|C#.NET|Active|Dmitry Merzlyakov|
 
 [ledger]http://github.com/ledger/ledger
