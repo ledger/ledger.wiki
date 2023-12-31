@@ -1,4 +1,4 @@
-Ledger has been ported to a few other languages, in case you'd prefer to pursue your coding interests there.  Here are the known ports, and their current status: (There is a similar list on <https://plaintextaccounting.org/#software>.)
+Ledger has been ported to a few other languages, in case you'd prefer to pursue your coding interests there.  Here are the known ports, and their current status: (There is a similar list on "plaintextaccounting.org":plaintextaccounting.)
 
 |_.Project|_.Language|_.Status|Maintainer|
 |"Ledger":ledger|C++|This project! Active|John Wiegley|
@@ -28,3 +28,4 @@ Ledger has been ported to a few other languages, in case you'd prefer to pursue 
 [tackler]https://gitlab.com/e257/accounting/tackler
 [rust_ledger]https://github.com/ebcrowder/rust_ledger
 [nledger]https://github.com/dmitry-merzlyakov/nledger
+[plaintextaccounting]https://plaintextaccounting.org/#software
