@@ -13,8 +13,8 @@ We'll start by banking 10,000 Australian dollars.
 
 ```
 2009/01/01 First sale
-    Income:Sales                            -10000.00 AUD
     Assets:Bank                              10000.00 AUD
+    Income:Sales                            -10000.00 AUD
 ```
 \
 Now on the first of February we'll receive a bill 1,000 euros for
@@ -29,7 +29,7 @@ P 2009/02/01 EUR 2.00 AUD
     Expenses:Marketing                            2000.00 AUD
     Equity:Trading:Currency:AUD-EUR:AUD          -2000.00 AUD
     Equity:Trading:Currency:AUD-EUR:EUR           1000.00 EUR
-    Liabilities:Accounts Payable:EUR             -1000.00 EUR
+    Liabilities:Accounts-Payable:EUR             -1000.00 EUR
 ```
 \
 Now on the 15th of February the Euro will only be worth \$1.90.
@@ -45,7 +45,7 @@ Note that "-X" is only supported in ledger 3 or later.
 ```
 $ ledger -X AUD -f invoice.dat bal assets liabilities
         10000.00 AUD  Assets:Bank
-        -1900.00 AUD  Liabilities:Accounts Payable:EUR
+        -1900.00 AUD  Liabilities:Accounts-Payable:EUR
 --------------------
          8100.00 AUD
 ```
@@ -77,10 +77,10 @@ trading account.
 ```
 P 2009/03/01 EUR 1.95 AUD
 2009/03/01 Pay Marketing Invoice (1 EUR = 1.95 AUD)
-    Assets:Bank                              -1950.00 AUD
-    Equity:Trading:Currency:AUD-EUR:EUR       1950.00 AUD
+    Liabilities:Accounts-Payable:EUR          1000.00 EUR
     Equity:Trading:Currency:AUD-EUR:AUD      -1000.00 EUR
-    Liabilities:Accounts Payable:EUR          1000.00 EUR
+    Equity:Trading:Currency:AUD-EUR:EUR       1950.00 AUD
+    Assets:Bank                              -1950.00 AUD
 ```
 
 Here is the balance sheet
