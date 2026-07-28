@@ -14,6 +14,7 @@ Ledger has been ported to a few other languages, in case you'd prefer to pursue 
 |"sm-Ledger":sm-ledger|SmallTalk|Proof of concept, abandoned|Simon Michael|
 |"rust_ledger":rust_ledger|Rust|Abandoned|Eric Crowder|
 |"nledger":nledger|C#.NET|Abandoned|Dmitry Merzlyakov|
+|"Ruby Ledger":Ruby_Ledger|Ruby|Active|A'buroos A'abdul K'ashif|
 
 [ledger]http://github.com/ledger/ledger
 [hledger]http://hledger.org
@@ -29,3 +30,4 @@ Ledger has been ported to a few other languages, in case you'd prefer to pursue 
 [rust_ledger]https://github.com/ebcrowder/rust_ledger
 [nledger]https://github.com/dmitry-merzlyakov/nledger
 [plaintextaccounting]https://plaintextaccounting.org/#software
+[Ruby_Ledger]https://github.com/aburoos/ruby_ledger
